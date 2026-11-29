@@ -19,26 +19,27 @@ body {
     overflow: visible !important;
 }
 
-/* Marca del bar en la barra superior izquierda con Meddon grande y sobresaliendo */
+/* Marca del bar en la barra superior izquierda con Alex Brush grande sobresaliendo */
 a.marca-firma-oficina,
 .marca-firma-oficina {
-    font-family: 'Meddon', cursive !important;
-    font-size: 4.2rem !important;
+    font-family: 'Alex Brush', 'Brush Script MT', 'Segoe Script', cursive !important;
+    font-size: 6.5rem !important;
     font-weight: 400 !important;
     font-style: normal !important;
-    line-height: 0.75 !important;
+    line-height: 0.72 !important;
     letter-spacing: 0.5px;
     text-transform: none !important;
-    position: relative;
-    top: 16px;
+    position: absolute;
+    top: 8px;
+    left: 16px;
     z-index: 1055;
     white-space: nowrap;
 }
 
-/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
+/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA (CON ESPACIO PARA LA FIRMA) */
 .caja-busqueda-navbar {
-    width: 55%;
-    margin-left: 3rem; /* Desplazamiento hacia la derecha */
+    width: 52%;
+    margin-left: 16rem; /* Espacio para que la firma grande no tape la barra de búsqueda */
 }
 
 .caja-busqueda-navbar input {
@@ -103,12 +104,13 @@ a.marca-firma-oficina,
 @media (max-width: 991.98px) {
     a.marca-firma-oficina,
     .marca-firma-oficina {
-        font-size: 2.8rem !important;
-        top: 10px;
+        font-size: 4.2rem !important;
+        top: 6px;
+        left: 12px;
     }
 
     .caja-busqueda-navbar {
         width: 45%;
-        margin-left: 1rem;
+        margin-left: 10.5rem;
     }
 }
