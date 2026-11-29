@@ -8,35 +8,61 @@ body {
 }
 
 /* Fondo cálido ambiente bar */
-.fondo-bar-cálido {
+.fondo-bar-calido {
     background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
     min-height: 100vh;
 }
 
-/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
-.caja-busqueda-navbar {
-    width: 55%;
-    margin-left: 3rem; /* Desplazamiento hacia la derecha */
+/* Contenedor principal */
+.contenedor-altura-completa {
+    min-height: 62vh;
 }
 
-.caja-busqueda-navbar input {
-    font-family: Arial, sans-serif;
-    font-weight: bold !important; /* Texto interno en negrita */
-    border-radius: 6px !important;
+/* Línea divisoria vertical */
+.border-divider-vertical {
+    border-right: 3px solid #d4a373;
 }
 
-/* Estilos para que el texto del placeholder también sea negrita en navegadores compatibles */
-.caja-busqueda-navbar input::placeholder {
-    font-weight: bold !important;
-    color: #495057;
+/* Cuadro grande del formulario en gris claro */
+.caja-formulario-gris {
+    background-color: #e9ecef !important;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
 }
 
-/* Evitar que los enlaces del navbar se dividan */
-.nav-link {
+/* Campos de entrada en gris más oscuro */
+.input-fondo-oscuro {
+    background-color: #ced4da !important;
+    border: 2px solid #6c757d !important;
+    color: #212529 !important;
+    font-weight: bold;
+}
+
+/* Caja oscura de la marca a la izquierda */
+.caja-titulo-marca-oscura {
+    background-color: #343a40;
+    color: #ffffff;
+    border: 3px solid #212529;
+    border-radius: 12px;
+    padding: 40px 20px;
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.titulo-optibar-imponente {
+    font-size: 4.8rem;
+    letter-spacing: -1px;
+    line-height: 1;
     white-space: nowrap;
+    color: #ffffff !important;
 }
 
-/* Estilos para la marca y eslogan en la esquina superior derecha */
+.texto-eslogan-beige {
+    color: #f4ebd0 !important;
+    font-size: 1.1rem;
+}
+
+/* Marca y eslogan en la esquina superior derecha del Navbar */
 .marca-superior-derecha {
     line-height: 1.1;
     white-space: nowrap;
@@ -56,6 +82,11 @@ body {
     letter-spacing: 0.5px;
 }
 
+/* Enlaces del navbar de corrido */
+.nav-link {
+    white-space: nowrap;
+}
+
 /* FOOTER ESTÁNDAR */
 .footer-conocenos {
     background-color: #212529 !important;
@@ -73,7 +104,17 @@ body {
 }
 
 .footer-conocenos p {
-    font-size: 0.65rem;
-    line-height: 1.3;
+    font-size: 0.68rem;
+    line-height: 1.4;
 }
 
+@media (max-width: 767.98px) {
+    .border-divider-vertical {
+        border-right: none;
+        border-bottom: 3px solid #d4a373;
+    }
+
+    .titulo-optibar-imponente {
+        font-size: 3rem;
+    }
+}
