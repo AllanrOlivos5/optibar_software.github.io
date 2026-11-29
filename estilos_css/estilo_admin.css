@@ -1,0 +1,199 @@
+/* Tipografía Arial Black general */
+body {
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.texto-arial-black {
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+/* Fondo cálido ambiente bar */
+.fondo-bar-calido {
+    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
+    min-height: 100vh;
+}
+
+/* Badge superior derecho: Administrador. + ícono */
+.caja-badge-admin {
+    background-color: #f4ebd0;
+    border: 2px solid #d4a373;
+    border-radius: 6px;
+}
+
+.icono-perfil-mini {
+    position: relative;
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #212529;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.icono-perfil-mini::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #f4ebd0;
+}
+
+.icono-perfil-mini::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 8px;
+    border-radius: 50% 50% 0 0;
+    background-color: #f4ebd0;
+}
+
+/* Barra lateral izquierda */
+.barra-lateral-admin {
+    background-color: #e9ecef;
+    border-right: 3px solid #d4a373;
+}
+
+/* Botones de módulos en la barra lateral */
+.boton-modulo-admin {
+    background-color: #ffffff;
+    color: #212529;
+    border: 2px solid #212529;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.boton-modulo-admin:hover,
+.boton-modulo-admin:focus {
+    background-color: #212529;
+    color: #f4ebd0;
+    border-color: #d4a373;
+}
+
+/* Recuadro central: La Oficina BAR */
+.recuadro-la-oficina {
+    min-height: 290px;
+    background-color: #ced4da;
+    border: 2px solid #212529;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.titulo-la-oficina {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+}
+
+.subtitulo-bar {
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+    letter-spacing: 2px;
+}
+
+/* Columna derecha: Tarjeta de perfil */
+.tarjeta-perfil-admin {
+    background-color: #ced4da;
+    border: 2px solid #212529;
+    border-radius: 8px;
+}
+
+.avatar-silueta-admin {
+    position: relative;
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    background-color: #212529;
+    overflow: hidden;
+    border: 3px solid #d4a373;
+}
+
+.avatar-silueta-admin::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #f4ebd0;
+}
+
+.avatar-silueta-admin::after {
+    content: "";
+    position: absolute;
+    bottom: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 62px;
+    height: 40px;
+    border-radius: 50% 50% 0 0;
+    background-color: #f4ebd0;
+}
+
+.caja-datos-admin {
+    background-color: #ffffff;
+    border: 2px solid #212529;
+    border-radius: 6px;
+    min-height: 155px;
+}
+
+/* Marca y eslogan en la esquina superior derecha del Navbar */
+.marca-superior-derecha {
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+.titulo-optibar-header {
+    font-size: 1.2rem;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+    margin: 0;
+}
+
+.eslogan-optibar-header {
+    font-size: 0.55rem;
+    color: #d4a373;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    white-space: nowrap;
+}
+
+/* FOOTER ESTÁNDAR */
+.footer-conocenos {
+    background-color: #212529 !important;
+    color: #f8f9fa !important;
+    border-top: 3px solid #d4a373;
+}
+
+.footer-conocenos h3 {
+    font-size: 1.1rem;
+}
+
+.footer-conocenos h6 {
+    font-size: 0.75rem;
+    color: #d4a373;
+}
+
+.footer-conocenos p {
+    font-size: 0.65rem;
+    line-height: 1.3;
+}
+
+@media (max-width: 991.98px) {
+    .barra-lateral-admin {
+        border-right: none;
+        border-bottom: 3px solid #d4a373;
+    }
+}
