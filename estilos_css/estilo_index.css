@@ -7,10 +7,19 @@ body {
     font-family: 'Arial Black', Gadget, sans-serif;
 }
 
-/* Fondo cálido ambiente bar */
-.fondo-bar-cálido {
-    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
+/* Fondo blanco total neutro */
+.fondo-blanco-total {
+    background-color: #ffffff;
     min-height: 100vh;
+}
+
+/* Marca del bar en la barra superior izquierda con estilo de firma */
+.marca-firma-oficina {
+    font-family: 'Alex Brush', 'Brush Script MT', 'Segoe Script', cursive;
+    font-size: 2.3rem;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 1px;
 }
 
 /* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
