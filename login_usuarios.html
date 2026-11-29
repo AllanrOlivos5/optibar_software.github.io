@@ -58,16 +58,16 @@
 
                     <h4 class="fw-bold mb-1 text-dark">Iniciar Sesión</h4>
                     <p class="mb-3 text-muted texto-arial-black" style="font-size: 0.75rem;">
-                        Ingresa tus credenciales y selecciona tu rol para continuar
+                        Selecciona tu rol para simular el ingreso a su interfaz
                     </p>
 
-                    <form id="formLogin" novalidate>
+                    <form id="formLoginSimulado" novalidate>
                         <div class="mb-2">
-                            <label for="rolUsuario" class="form-label fw-bold small mb-1">Rol de Usuario:</label>
-                            <select id="rolUsuario" name="rol" class="form-select form-select-sm input-fondo-oscuro" required>
-                                <option value="cliente" selected>Cliente</option>
-                                <option value="empleado">Empleado (Mesero / Cajero)</option>
-                                <option value="administrador">Administrador</option>
+                            <label for="rolIngreso" class="form-label fw-bold small mb-1">Ingresar como:</label>
+                            <select id="rolIngreso" name="rol" class="form-select form-select-sm input-fondo-oscuro">
+                                <option value="administrador" selected>Administrador</option>
+                                <option value="cliente">Cliente</option>
+                                <option value="empleado">Empleado</option>
                                 <option value="conductor">Conductor Elegido</option>
                             </select>
                         </div>
@@ -84,16 +84,12 @@
 
                         <div class="mb-2">
                             <label for="numeroDocumento" class="form-label fw-bold small mb-1">Número de documento:</label>
-                            <input id="numeroDocumento" name="numero_documento" type="text" inputmode="numeric" class="form-control form-control-sm input-fondo-oscuro" required>
+                            <input id="numeroDocumento" name="numero_documento" type="text" inputmode="numeric" class="form-control form-control-sm input-fondo-oscuro" placeholder="Simulación (opcional)">
                         </div>
 
                         <div class="mb-3">
                             <label for="passwordUsuario" class="form-label fw-bold small mb-1">Password:</label>
-                            <input id="passwordUsuario" name="password" type="password" class="form-control form-control-sm input-fondo-oscuro" required>
-                        </div>
-
-                        <div id="mensajeLogin" class="alert alert-danger py-1 px-2 small d-none mb-2" role="alert">
-                            Completa el número de documento y la contraseña para ingresar.
+                            <input id="passwordUsuario" name="password" type="password" class="form-control form-control-sm input-fondo-oscuro" placeholder="Simulación (opcional)">
                         </div>
 
                         <div class="mb-3 d-flex flex-column gap-1">
@@ -143,31 +139,21 @@
         </div>
     </footer>
 
-    <!-- Redirección de prueba según rol (ajustable al conectar backend) -->
+    <!-- Simulación de redirección por rol -->
     <script>
-        document.getElementById('formLogin').addEventListener('submit', function (event) {
+        document.getElementById('formLoginSimulado').addEventListener('submit', function (event) {
             event.preventDefault();
 
-            const rol = document.getElementById('rolUsuario').value;
-            const doc = document.getElementById('numeroDocumento').value.trim();
-            const pass = document.getElementById('passwordUsuario').value.trim();
-            const alerta = document.getElementById('mensajeLogin');
+            const rolSeleccionado = document.getElementById('rolIngreso').value;
 
-            if (!doc || !pass) {
-                alerta.classList.remove('d-none');
-                return;
-            }
-
-            alerta.classList.add('d-none');
-
-            const rutasPorRol = {
+            const destinoPorRol = {
+                administrador: 'inicio_admin.html',
                 cliente: 'inicio_cliente.html',
                 empleado: 'inicio_empleado.html',
-                administrador: 'inicio_admin.html',
                 conductor: 'inicio_conductor.html'
             };
 
-            window.location.href = rutasPorRol[rol] || 'index.html';
+            window.location.href = destinoPorRol[rolSeleccionado] || 'inicio_admin.html';
         });
     </script>
 
