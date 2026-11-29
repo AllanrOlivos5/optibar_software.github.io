@@ -13,16 +13,15 @@ body {
     min-height: 100vh;
 }
 
-/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y ADAPTABLE */
+/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
 .caja-busqueda-navbar {
-    flex: 1 1 auto;
-    max-width: 55%;
-    margin-left: 3rem;
+    width: 55%;
+    margin-left: 3rem; /* Desplazamiento hacia la derecha */
 }
 
 .caja-busqueda-navbar input {
     font-family: Arial, sans-serif;
-    font-weight: bold !important;
+    font-weight: bold !important; /* Texto interno en negrita */
     border-radius: 6px !important;
 }
 
@@ -76,14 +75,4 @@ body {
 .footer-conocenos p {
     font-size: 0.65rem;
     line-height: 1.3;
-}
-
-/* Ajuste para pantallas medianas y pequeñas sin recortar el buscador */
-@media (max-width: 991.98px) {
-    .caja-busqueda-navbar {
-        width: 100%;
-        max-width: 100%;
-        margin-left: 0;
-        margin-top: 0.4rem;
-    }
 }
