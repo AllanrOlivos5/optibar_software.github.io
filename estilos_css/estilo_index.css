@@ -13,25 +13,26 @@ body {
     min-height: 100vh;
 }
 
-/* Permitir que la firma sobresalga un poco de la barra de navegación */
+/* Permitir que la firma sobresalga de la barra de navegación */
 .navbar-firma-visible,
 .navbar-firma-visible .container-fluid {
     overflow: visible !important;
 }
 
-/* Marca del bar en la barra superior izquierda con estilo de firma sobresaliendo */
+/* Marca del bar en la barra superior izquierda con Meddon grande y sobresaliendo */
 a.marca-firma-oficina,
 .marca-firma-oficina {
-    font-family: 'Alex Brush', 'Great Vibes', 'Brush Script MT', 'Segoe Script', cursive !important;
-    font-size: 6 rem !important;
+    font-family: 'Meddon', cursive !important;
+    font-size: 4.2rem !important;
     font-weight: 400 !important;
     font-style: normal !important;
-    line-height: 0.85 !important;
-    letter-spacing: 1px;
+    line-height: 0.75 !important;
+    letter-spacing: 0.5px;
     text-transform: none !important;
     position: relative;
-    top: 6px;
-    z-index: 1050;
+    top: 16px;
+    z-index: 1055;
+    white-space: nowrap;
 }
 
 /* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
@@ -96,4 +97,18 @@ a.marca-firma-oficina,
 .footer-conocenos p {
     font-size: 0.65rem;
     line-height: 1.3;
+}
+
+/* Ajuste responsivo para pantallas medianas y pequeñas */
+@media (max-width: 991.98px) {
+    a.marca-firma-oficina,
+    .marca-firma-oficina {
+        font-size: 2.8rem !important;
+        top: 10px;
+    }
+
+    .caja-busqueda-navbar {
+        width: 45%;
+        margin-left: 1rem;
+    }
 }
