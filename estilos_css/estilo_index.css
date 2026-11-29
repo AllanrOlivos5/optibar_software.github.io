@@ -7,75 +7,33 @@ body {
     font-family: 'Arial Black', Gadget, sans-serif;
 }
 
-/* Fondo blanco total neutro */
-.fondo-blanco-total {
-    background-color: #ffffff;
+/* Fondo cálido ambiente bar */
+.fondo-bar-cálido {
+    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
     min-height: 100vh;
 }
 
-/* BARRA DE NAVEGACIÓN EN GRIS CLARO Y MÁS BAJA */
-nav.navbar,
-nav.navbar-firma-visible {
-    background-color: #d9dde2 !important;
-    color: #212529 !important;
-    border-bottom: 2px solid #b8bec6;
-    padding-top: 1.4rem !important;
-    padding-bottom: 1.4rem !important;
-    min-height: 84px;
-    overflow: visible !important;
-}
-
-nav.navbar .container-fluid {
-    overflow: visible !important;
-}
-
-nav.navbar .nav-link {
-    color: #212529 !important;
-    white-space: nowrap;
-}
-
-nav.navbar .nav-link:hover,
-nav.navbar .nav-link.active {
-    color: #343a40 !important;
-    text-decoration: underline;
-}
-
-/* Marca del bar en la barra superior izquierda con Alex Brush grande sobresaliendo */
-a.marca-firma-oficina,
-.marca-firma-oficina {
-    font-family: 'Alex Brush', 'Brush Script MT', 'Segoe Script', cursive !important;
-    font-size: 4.0 rem !important;
-    font-weight: 400 !important;
-    font-style: normal !important;
-    line-height: 0.72 !important;
-    letter-spacing: 0.5px;
-    text-transform: none !important;
-    color: #212529 !important;
-    position: absolute;
-    top: 18px;
-    left: 16px;
-    z-index: 1055;
-    white-space: nowrap;
-}
-
-/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA (CON ESPACIO PARA LA FIRMA) */
+/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
 .caja-busqueda-navbar {
-    width: 52%;
-    margin-left: 16rem;
+    width: 55%;
+    margin-left: 3rem; /* Desplazamiento hacia la derecha */
 }
 
 .caja-busqueda-navbar input {
     font-family: Arial, sans-serif;
-    font-weight: bold !important;
+    font-weight: bold !important; /* Texto interno en negrita */
     border-radius: 6px !important;
-    border: 1px solid #868e96;
-    background-color: #ffffff;
-    color: #212529;
 }
 
+/* Estilos para que el texto del placeholder también sea negrita en navegadores compatibles */
 .caja-busqueda-navbar input::placeholder {
     font-weight: bold !important;
     color: #495057;
+}
+
+/* Evitar que los enlaces del navbar se dividan */
+.nav-link {
+    white-space: nowrap;
 }
 
 /* Estilos para la marca y eslogan en la esquina superior derecha */
@@ -87,60 +45,34 @@ a.marca-firma-oficina,
 .titulo-optibar-header {
     font-size: 1.2rem;
     letter-spacing: -0.5px;
-    color: #212529 !important;
+    color: #ffffff;
     margin: 0;
 }
 
 .eslogan-optibar-header {
     font-size: 0.55rem;
-    color: #343a40 !important; /* Gris oscuro en lugar de amarillo */
+    color: #d4a373;
     margin: 0;
     letter-spacing: 0.5px;
 }
 
-/* FOOTER EN GRIS CLARO */
-footer.footer-conocenos,
+/* FOOTER ESTÁNDAR */
 .footer-conocenos {
-    background-color: #d9dde2 !important;
-    color: #212529 !important;
-    border-top: 2px solid #b8bec6 !important;
+    background-color: #212529 !important;
+    color: #f8f9fa !important;
+    border-top: 3px solid #d4a373;
 }
 
-footer.footer-conocenos h3,
 .footer-conocenos h3 {
     font-size: 1.1rem;
-    color: #212529 !important;
 }
 
-footer.footer-conocenos h6,
 .footer-conocenos h6 {
     font-size: 0.75rem;
-    color: #343a40 !important; /* Gris oscuro en lugar de amarillo */
+    color: #d4a373;
 }
 
-footer.footer-conocenos p,
 .footer-conocenos p {
     font-size: 0.65rem;
     line-height: 1.3;
-    color: #212529 !important;
-}
-
-footer.footer-conocenos .text-muted,
-.footer-conocenos .text-muted {
-    color: #495057 !important;
-}
-
-/* Ajuste responsivo para pantallas medianas y pequeñas */
-@media (max-width: 991.98px) {
-    a.marca-firma-oficina,
-    .marca-firma-oficina {
-        font-size: 4.2rem !important;
-        top: 14px;
-        left: 12px;
-    }
-
-    .caja-busqueda-navbar {
-        width: 45%;
-        margin-left: 10.5rem;
-    }
 }
