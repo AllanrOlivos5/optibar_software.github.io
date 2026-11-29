@@ -1,77 +1,89 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OptiBar - Página Principal</title>
-    
-    <!-- Bootstrap 5 local -->
-    <link rel="stylesheet" href="estilos_css/bootstrap.css">
-    <!-- Hoja de estilos exclusiva del index -->
-    <link rel="stylesheet" href="estilos_css/estilo_index.css">
-</head>
-<body class="fondo-bar-cálido d-flex flex-column min-vh-100">
+/* Tipografía Arial Black general */
+body {
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
 
-    <!-- BARRA DE NAVEGACIÓN -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
-        <div class="container-fluid d-flex align-items-center justify-content-between">
-            
-            <!-- MARCA PRINCIPAL IZQUIERDA -->
-            <a class="navbar-brand fw-bold fs-3 text-white m-0" href="index.html">OPTIBAR</a>
+.texto-arial-black {
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
 
-            <!-- BARRA DE BÚSQUEDA DESPLAZADA A LA DERECHA -->
-            <div class="caja-busqueda-navbar">
-                <form role="search">
-                    <input class="form-control form-control-sm w-100 px-3 py-1" type="search" placeholder="Buscar productos, bebidas, servicios..." aria-label="Buscar">
-                </form>
-            </div>
+/* Fondo cálido ambiente bar */
+.fondo-bar-cálido {
+    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
+    min-height: 100vh;
+}
 
-            <!-- DERECHA: OPTIBAR + SLOGAN + ENLACES DE NAVEGACIÓN DE CORRIDO -->
-            <div class="d-flex align-items-center gap-3">
-                <div class="text-end marca-superior-derecha d-none d-xl-block">
-                    <h6 class="titulo-optibar-header fw-bold">OPTIBAR</h6>
-                    <p class="eslogan-optibar-header fw-bold text-uppercase">Administra • Optimiza • Destaca</p>
-                </div>
+/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y ADAPTABLE */
+.caja-busqueda-navbar {
+    flex: 1 1 auto;
+    max-width: 55%;
+    margin-left: 3rem;
+}
 
-                <ul class="navbar-nav flex-row gap-3 m-0 align-items-center">
-                    <li class="nav-item">
-                        <a class="nav-link active fw-bold p-0" href="index.html">Inicio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-bold p-0" href="login_usuarios.html">Iniciar Sesión</a>
-                    </li>
-                </ul>
-            </div>
+.caja-busqueda-navbar input {
+    font-family: Arial, sans-serif;
+    font-weight: bold !important;
+    border-radius: 6px !important;
+}
 
-        </div>
-    </nav>
+/* Estilos para que el texto del placeholder también sea negrita en navegadores compatibles */
+.caja-busqueda-navbar input::placeholder {
+    font-weight: bold !important;
+    color: #495057;
+}
 
-    <!-- CONTENEDOR PRINCIPAL LIMPIO -->
-    <div class="container mt-4 mb-4 flex-grow-1">
-        <!-- Contenido principal libre -->
-    </div>
+/* Evitar que los enlaces del navbar se dividan */
+.nav-link {
+    white-space: nowrap;
+}
 
-    <!-- SECCIÓN CONÓCENOS (FOOTER) -->
-    <footer class="footer-conocenos py-3 mt-auto">
-        <div class="container text-center text-md-start">
-            <div class="row align-items-center">
-                <div class="col-md-4 mb-2 mb-md-0">
-                    <h3 class="fw-bold text-uppercase mb-1">CONÓCENOS</h3>
-                    <p class="text-muted mb-0">OptiBar - Sistema de gestión para el bar La Oficina.</p>
-                </div>
-                <div class="col-md-4 mb-2 mb-md-0">
-                    <h6 class="fw-bold text-uppercase mb-1">Contacto</h6>
-                    <p class="mb-0">Teléfono:67</p>
-                    <p class="mb-0">Dirección:</p>
-                </div>
-                <div class="col-md-4">
-                    <h6 class="fw-bold text-uppercase mb-1">Redes Sociales</h6>
-                    <p class="mb-0">Instagram:</p>
-                    <p class="mb-0">TikTok:</p>
-                </div>
-            </div>
-        </div>
-    </footer>
+/* Estilos para la marca y eslogan en la esquina superior derecha */
+.marca-superior-derecha {
+    line-height: 1.1;
+    white-space: nowrap;
+}
 
-</body>
-</html>
+.titulo-optibar-header {
+    font-size: 1.2rem;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+    margin: 0;
+}
+
+.eslogan-optibar-header {
+    font-size: 0.55rem;
+    color: #d4a373;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* FOOTER ESTÁNDAR */
+.footer-conocenos {
+    background-color: #212529 !important;
+    color: #f8f9fa !important;
+    border-top: 3px solid #d4a373;
+}
+
+.footer-conocenos h3 {
+    font-size: 1.1rem;
+}
+
+.footer-conocenos h6 {
+    font-size: 0.75rem;
+    color: #d4a373;
+}
+
+.footer-conocenos p {
+    font-size: 0.65rem;
+    line-height: 1.3;
+}
+
+/* Ajuste para pantallas medianas y pequeñas sin recortar el buscador */
+@media (max-width: 991.98px) {
+    .caja-busqueda-navbar {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-top: 0.4rem;
+    }
+}
