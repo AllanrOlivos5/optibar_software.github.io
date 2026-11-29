@@ -4,22 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OptiBar - Iniciar Sesión</title>
-    
+
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos del login -->
     <link rel="stylesheet" href="estilos_css/estilo_login.css">
 </head>
-<body class="fondo-bar-cálido d-flex flex-column min-vh-100">
+<body class="fondo-bar-calido d-flex flex-column min-vh-100">
 
-    <!-- BARRA DE NAVEGACIÓN (CON EL NOMBRE Y SLOGAN A LA DERECHA) -->
+    <!-- BARRA DE NAVEGACIÓN -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
         <div class="container-fluid d-flex align-items-center justify-content-between">
-            
+
             <!-- MARCA PRINCIPAL IZQUIERDA -->
             <a class="navbar-brand fw-bold fs-3 text-white m-0" href="index.html">OPTIBAR</a>
 
-            <!-- DERECHA: OPTIBAR + SLOGAN + ENLACES DE NAVEGACIÓN DE CORRIDO -->
+            <!-- DERECHA: OPTIBAR + SLOGAN + ENLACES DE NAVEGACIÓN -->
             <div class="d-flex align-items-center gap-3">
                 <div class="text-end marca-superior-derecha">
                     <h6 class="titulo-optibar-header fw-bold">OPTIBAR</h6>
@@ -40,10 +40,10 @@
     </nav>
 
     <!-- CONTENEDOR PRINCIPAL DEL LOGIN -->
-    <div class="container mt-4 mb-5 flex-grow-1">
-        <div class="row d-flex align-items-stretch contenedor-altura-completa">
-            
-            <!-- COLUMNA IZQUIERDA: Caja negra con la marca -->
+    <div class="container mt-3 mb-4 flex-grow-1 d-flex align-items-center">
+        <div class="row w-100 d-flex align-items-stretch contenedor-altura-completa">
+
+            <!-- COLUMNA IZQUIERDA: Caja oscura con la marca -->
             <div class="col-md-6 border-divider-vertical d-flex align-items-center justify-content-center p-3">
                 <div class="caja-titulo-marca-oscura text-center">
                     <h1 class="fw-bold mb-3 titulo-optibar-imponente">OPTIBAR</h1>
@@ -53,33 +53,47 @@
             </div>
 
             <!-- COLUMNA DERECHA: Formulario de Login -->
-            <div class="col-md-6 d-flex align-items-center p-4">
+            <div class="col-md-6 d-flex align-items-center p-3 p-md-4">
                 <div class="w-100 p-4 caja-formulario-gris shadow-sm">
-                    
-                    <h4 class="fw-bold mb-2 text-dark">Iniciar Sesión</h4>
+
+                    <h4 class="fw-bold mb-1 text-dark">Iniciar Sesión</h4>
                     <p class="mb-3 text-muted texto-arial-black" style="font-size: 0.75rem;">
-                        Ingresa tus datos para acceder al sistema
+                        Ingresa tus credenciales y selecciona tu rol para continuar
                     </p>
 
-                    <form>
+                    <form id="formLogin" novalidate>
                         <div class="mb-2">
-                            <label class="form-label fw-bold small mb-1">Tipo de Documento:</label>
-                            <select class="form-select form-select-sm input-fondo-oscuro">
-                                <option selected>Cédula de Ciudadanía</option>
-                                <option value="1">Tarjeta de Identidad</option>
-                                <option value="2">Cédula de Extranjería</option>
-                                <option value="3">Pasaporte</option>
+                            <label for="rolUsuario" class="form-label fw-bold small mb-1">Rol de Usuario:</label>
+                            <select id="rolUsuario" name="rol" class="form-select form-select-sm input-fondo-oscuro" required>
+                                <option value="cliente" selected>Cliente</option>
+                                <option value="empleado">Empleado (Mesero / Cajero)</option>
+                                <option value="administrador">Administrador</option>
+                                <option value="conductor">Conductor Elegido</option>
                             </select>
                         </div>
 
                         <div class="mb-2">
-                            <label class="form-label fw-bold small mb-1">Número de documento:</label>
-                            <input type="number" class="form-control form-control-sm input-fondo-oscuro">
+                            <label for="tipoDocumento" class="form-label fw-bold small mb-1">Tipo de Documento:</label>
+                            <select id="tipoDocumento" name="tipo_documento" class="form-select form-select-sm input-fondo-oscuro">
+                                <option selected>Cédula de Ciudadanía</option>
+                                <option value="TI">Tarjeta de Identidad</option>
+                                <option value="CE">Cédula de Extranjería</option>
+                                <option value="PAS">Pasaporte</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-2">
+                            <label for="numeroDocumento" class="form-label fw-bold small mb-1">Número de documento:</label>
+                            <input id="numeroDocumento" name="numero_documento" type="text" inputmode="numeric" class="form-control form-control-sm input-fondo-oscuro" required>
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-bold small mb-1">Password:</label>
-                            <input type="password" class="form-control form-control-sm input-fondo-oscuro">
+                            <label for="passwordUsuario" class="form-label fw-bold small mb-1">Password:</label>
+                            <input id="passwordUsuario" name="password" type="password" class="form-control form-control-sm input-fondo-oscuro" required>
+                        </div>
+
+                        <div id="mensajeLogin" class="alert alert-danger py-1 px-2 small d-none mb-2" role="alert">
+                            Completa el número de documento y la contraseña para ingresar.
                         </div>
 
                         <div class="mb-3 d-flex flex-column gap-1">
@@ -94,11 +108,10 @@
                             </div>
                         </div>
 
-                        <!-- Botón Ingresar -->
                         <div class="text-end">
-                            <a href="index.html" class="btn btn-dark btn-sm px-4 py-1 fw-bold text-decoration-none">
+                            <button type="submit" class="btn btn-dark btn-sm px-4 py-1 fw-bold">
                                 Ingresar
-                            </a>
+                            </button>
                         </div>
                     </form>
 
@@ -130,6 +143,33 @@
         </div>
     </footer>
 
+    <!-- Redirección de prueba según rol (ajustable al conectar backend) -->
+    <script>
+        document.getElementById('formLogin').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const rol = document.getElementById('rolUsuario').value;
+            const doc = document.getElementById('numeroDocumento').value.trim();
+            const pass = document.getElementById('passwordUsuario').value.trim();
+            const alerta = document.getElementById('mensajeLogin');
+
+            if (!doc || !pass) {
+                alerta.classList.remove('d-none');
+                return;
+            }
+
+            alerta.classList.add('d-none');
+
+            const rutasPorRol = {
+                cliente: 'inicio_cliente.html',
+                empleado: 'inicio_empleado.html',
+                administrador: 'inicio_admin.html',
+                conductor: 'inicio_conductor.html'
+            };
+
+            window.location.href = rutasPorRol[rol] || 'index.html';
+        });
+    </script>
+
 </body>
 </html>
-
