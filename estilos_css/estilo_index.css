@@ -14,12 +14,15 @@ body {
 }
 
 /* Marca del bar en la barra superior izquierda con estilo de firma */
+a.marca-firma-oficina,
 .marca-firma-oficina {
-    font-family: 'Alex Brush', 'Brush Script MT', 'Segoe Script', cursive;
-    font-size: 2.3rem;
-    font-weight: 400;
+    font-family: 'Alex Brush', 'Great Vibes', 'Brush Script MT', 'Segoe Script', cursive !important;
+    font-size: 2.5rem !important;
+    font-weight: 400 !important;
+    font-style: normal;
     line-height: 1;
     letter-spacing: 1px;
+    text-transform: none;
 }
 
 /* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
