@@ -1,12 +1,9 @@
 /* Tipografía general */
-body {
+body.fondo-crema-admin {
     font-family: 'Arial Black', Gadget, sans-serif;
-}
-
-/* Fondo crema suave */
-.fondo-crema-admin {
-    background-color: #f6f1df;
+    background-color: #f6f1df !important;
     min-height: 100vh;
+    margin: 0;
 }
 
 /* Barra superior */
@@ -37,6 +34,7 @@ body {
     font-weight: bold;
     padding: 5px 12px;
     border-radius: 6px;
+    text-decoration: none;
 }
 
 .btn-salir-admin:hover {
@@ -45,10 +43,11 @@ body {
 }
 
 /* Panel lateral izquierdo SIEMPRE FIJO y sin botón de líneas */
+aside.panel-lateral-fijo-admin,
 .panel-lateral-fijo-admin {
     width: 225px;
     min-width: 225px;
-    background-color: #e2e6ea;
+    background-color: #e2e6ea !important;
     border-right: 2px solid #c5b393;
     padding: 1rem 0.85rem;
 }
@@ -68,35 +67,38 @@ body {
     letter-spacing: 0.5px;
 }
 
+a.btn-opcion-admin,
 .btn-opcion-admin {
     display: block;
     width: 100%;
-    background-color: #ffffff;
-    color: #212529;
-    border: 1.5px solid #495057;
+    background-color: #ffffff !important;
+    color: #212529 !important;
+    border: 1.5px solid #495057 !important;
     border-radius: 6px;
     padding: 0.55rem 0.75rem;
     font-size: 0.75rem;
     text-align: center;
-    text-decoration: none;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+    text-decoration: none !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
     transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
+a.btn-opcion-admin:hover,
 .btn-opcion-admin:hover {
-    background-color: #f8f9fa;
-    color: #000000;
+    background-color: #f8f9fa !important;
+    color: #000000 !important;
     transform: translateY(-1px);
 }
 
 /* Tarjeta central La Oficina BAR */
+div.tarjeta-marca-bar,
 .tarjeta-marca-bar {
-    background-color: #cfd5dc;
+    background-color: #cfd5dc !important;
     border: 1.5px solid #495057;
     border-radius: 8px;
     min-height: 290px;
     padding: 2rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .titulo-la-oficina {
@@ -111,12 +113,13 @@ body {
 }
 
 /* Tarjeta derecha de perfil */
+div.tarjeta-perfil-admin,
 .tarjeta-perfil-admin {
-    background-color: #cfd5dc;
+    background-color: #cfd5dc !important;
     border: 1.5px solid #495057;
     border-radius: 8px;
     padding: 1.35rem 1rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .avatar-perfil-admin {
@@ -130,8 +133,9 @@ body {
     justify-content: center;
 }
 
+div.caja-datos-admin,
 .caja-datos-admin {
-    background-color: #ffffff;
+    background-color: #ffffff !important;
     border: 1.5px solid #495057;
     border-radius: 8px;
     padding: 1rem 1.1rem;
@@ -141,6 +145,7 @@ body {
 }
 
 /* Footer estándar */
+footer.footer-conocenos,
 .footer-conocenos {
     background-color: #212529 !important;
     color: #f8f9fa !important;
@@ -167,6 +172,7 @@ body {
         flex-direction: column;
     }
 
+    aside.panel-lateral-fijo-admin,
     .panel-lateral-fijo-admin {
         width: 100%;
         min-width: 100%;
