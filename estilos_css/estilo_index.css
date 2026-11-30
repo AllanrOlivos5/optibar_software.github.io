@@ -46,7 +46,7 @@ body {
 
 /* Marca y eslogan en la esquina superior derecha */
 .marca-superior-derecha {
-    line-height: 1.1;
+    line-height: 1.2;
     white-space: nowrap;
 }
 
@@ -58,7 +58,7 @@ body {
 }
 
 .eslogan-optibar-header {
-    font-size: 0.55rem;
+    font-size: 1.0rem;
     color: #d4a373;
     margin: 0;
     letter-spacing: 0.5px;
