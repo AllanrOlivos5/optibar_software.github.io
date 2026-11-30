@@ -8,42 +8,42 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del panel administrador -->
-    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=6">
+    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=7">
 </head>
 <body class="cuerpo-admin d-flex flex-column min-vh-100">
 
-    <!-- BARRA SUPERIOR CON ÍCONO DE PERFIL GRANDE Y BOTÓN CERRAR SESIÓN -->
+    <!-- BARRA SUPERIOR CON ÍCONO SUELTO Y TEXTO "CERRAR SESIÓN" -->
     <header class="barra-superior-admin bg-dark text-white px-4 py-3 d-flex align-items-center justify-content-between">
         <div class="d-flex align-items-center gap-3">
             <button type="button" id="btnToggleSidebar" class="btn-menu-movil d-lg-none" aria-label="Abrir menú">
                 Menu
             </button>
             <a href="inicio_admin.html" class="marca-barra-admin text-white text-decoration-none">
-                LA OFICINA - BAR <span class="submarca-barra">·</span>
+                LA OFICINA - BAR
             </a>
         </div>
 
         <div class="d-flex align-items-center gap-3">
-            <span class="icono-perfil-admin" title="Administrador" aria-label="Administrador">
-                <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-hidden="true">
-                    <circle cx="32" cy="21" r="11" fill="#111111" />
-                    <path d="M10 53 C10 38, 20 33, 32 33 C44 33, 54 38, 54 53 Z" fill="#111111" />
+            <span class="icono-perfil-suelto" title="Administrador" aria-label="Administrador">
+                <svg viewBox="0 0 64 64" width="38" height="38" role="img" aria-hidden="true">
+                    <circle cx="32" cy="21" r="11" fill="#ffffff" />
+                    <path d="M10 53 C10 38, 20 33, 32 33 C44 33, 54 38, 54 53 Z" fill="#ffffff" />
                 </svg>
             </span>
-            <a href="login_usuarios.html" class="btn-salir-admin text-decoration-none" title="Cerrar sesión">Cerrar sesión</a>
+            <a href="login_usuarios.html" class="enlace-cerrar-sesion">Cerrar sesión</a>
         </div>
     </header>
 
     <!-- CONTENEDOR PRINCIPAL: MENÚ LATERAL + ÁREA DE TRABAJO -->
     <div class="contenedor-panel-admin d-flex flex-grow-1">
 
-        <!-- MENÚ LATERAL DESPLEGABLE -->
+        <!-- MENÚ LATERAL DESPLEGABLE FUNCIONAL -->
         <aside id="sidebarAdmin" class="sidebar-admin">
             <div class="sidebar-encabezado">
                 <span class="titulo-sidebar-superior">PANEL ADMINISTRATIVO</span>
             </div>
 
-            <!-- INICIO (SIN ETIQUETA ACTIVO) -->
+            <!-- INICIO -->
             <div class="px-2 pt-2 pb-1">
                 <button type="button" class="item-inicio-menu w-100 d-flex align-items-center justify-content-between" data-seccion="inicio">
                     <span>Inicio</span>
@@ -51,15 +51,15 @@
             </div>
 
             <!-- CATEGORÍA 1: GESTIÓN DEL BAR -->
-            <div class="categoria-sidebar">gESTIÓN DEL BAR</div>
+            <div class="categoria-sidebar">GESTIÓN DEL BAR</div>
 
             <!-- 1. Usuarios y roles -->
             <div class="grupo-desplegable">
-                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuUsuarios" aria-expanded="false" aria-controls="menuUsuarios">
+                <button type="button" class="btn-grupo-sidebar" data-target="menuUsuarios" aria-expanded="false">
                     <span>Usuarios y roles</span>
                     <span class="circulo-negro-menu" aria-hidden="true"></span>
                 </button>
-                <div class="collapse" id="menuUsuarios">
+                <div class="subgrupo-desplegable" id="menuUsuarios">
                     <ul class="lista-subopciones">
                         <li><a href="#modulo-consultar-usuarios" class="subopcion-link">Consultar usuarios</a></li>
                         <li><a href="#modulo-registrar-usuario" class="subopcion-link">Registrar usuario</a></li>
@@ -70,11 +70,11 @@
 
             <!-- 2. Empleados y conductores -->
             <div class="grupo-desplegable">
-                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPersonal" aria-expanded="false" aria-controls="menuPersonal">
+                <button type="button" class="btn-grupo-sidebar" data-target="menuPersonal" aria-expanded="false">
                     <span>Empleados y conductores</span>
                     <span class="circulo-negro-menu" aria-hidden="true"></span>
                 </button>
-                <div class="collapse" id="menuPersonal">
+                <div class="subgrupo-desplegable" id="menuPersonal">
                     <ul class="lista-subopciones">
                         <li><a href="#modulo-consultar-personal" class="subopcion-link">Consultar personal</a></li>
                         <li><a href="#modulo-registrar-empleado" class="subopcion-link">Registrar empleado</a></li>
@@ -85,11 +85,11 @@
 
             <!-- 3. Menú e inventario -->
             <div class="grupo-desplegable">
-                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuInventario" aria-expanded="false" aria-controls="menuInventario">
+                <button type="button" class="btn-grupo-sidebar" data-target="menuInventario" aria-expanded="false">
                     <span>Menú e inventario</span>
                     <span class="circulo-negro-menu" aria-hidden="true"></span>
                 </button>
-                <div class="collapse" id="menuInventario">
+                <div class="subgrupo-desplegable" id="menuInventario">
                     <ul class="lista-subopciones">
                         <li><a href="#modulo-productos" class="subopcion-link">Administrar productos</a></li>
                         <li><a href="#modulo-categorias-precios" class="subopcion-link">Categorías y precios</a></li>
@@ -100,11 +100,11 @@
 
             <!-- 4. Pedidos y mesas -->
             <div class="grupo-desplegable">
-                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPedidosMesas" aria-expanded="false" aria-controls="menuPedidosMesas">
+                <button type="button" class="btn-grupo-sidebar" data-target="menuPedidosMesas" aria-expanded="false">
                     <span>Pedidos y mesas</span>
                     <span class="circulo-negro-menu" aria-hidden="true"></span>
                 </button>
-                <div class="collapse" id="menuPedidosMesas">
+                <div class="subgrupo-desplegable" id="menuPedidosMesas">
                     <ul class="lista-subopciones">
                         <li><a href="#modulo-pedidos-activos" class="subopcion-link">Pedidos en curso</a></li>
                         <li><a href="#modulo-estado-mesas" class="subopcion-link">Estado de mesas</a></li>
@@ -115,11 +115,11 @@
 
             <!-- 5. Promociones y eventos -->
             <div class="grupo-desplegable">
-                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPromociones" aria-expanded="false" aria-controls="menuPromociones">
+                <button type="button" class="btn-grupo-sidebar" data-target="menuPromociones" aria-expanded="false">
                     <span>Promociones y eventos</span>
                     <span class="circulo-negro-menu" aria-hidden="true"></span>
                 </button>
-                <div class="collapse" id="menuPromociones">
+                <div class="subgrupo-desplegable" id="menuPromociones">
                     <ul class="lista-subopciones">
                         <li><a href="#modulo-promociones" class="subopcion-link">Ofertas y combos</a></li>
                         <li><a href="#modulo-eventos-bar" class="subopcion-link">Eventos especiales</a></li>
@@ -132,11 +132,11 @@
 
             <!-- 6. Reportes y métricas -->
             <div class="grupo-desplegable">
-                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuReportes" aria-expanded="false" aria-controls="menuReportes">
+                <button type="button" class="btn-grupo-sidebar" data-target="menuReportes" aria-expanded="false">
                     <span>Reportes</span>
                     <span class="circulo-negro-menu" aria-hidden="true"></span>
                 </button>
-                <div class="collapse" id="menuReportes">
+                <div class="subgrupo-desplegable" id="menuReportes">
                     <ul class="lista-subopciones">
                         <li><a href="#modulo-reportes-ventas" class="subopcion-link">Reporte de ventas</a></li>
                         <li><a href="#modulo-movimientos" class="subopcion-link">Historial de movimientos</a></li>
@@ -146,11 +146,11 @@
 
             <!-- 7. Seguridad y autoridad -->
             <div class="grupo-desplegable pb-3">
-                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuSeguridad" aria-expanded="false" aria-controls="menuSeguridad">
+                <button type="button" class="btn-grupo-sidebar" data-target="menuSeguridad" aria-expanded="false">
                     <span>Seguridad y autoridad</span>
                     <span class="circulo-negro-menu" aria-hidden="true"></span>
                 </button>
-                <div class="collapse" id="menuSeguridad">
+                <div class="subgrupo-desplegable" id="menuSeguridad">
                     <ul class="lista-subopciones">
                         <li><a href="#modulo-auditoria" class="subopcion-link">Auditoría de accesos</a></li>
                         <li><a href="#modulo-permisos-rol" class="subopcion-link">Control de autoridad</a></li>
@@ -159,7 +159,7 @@
             </div>
         </aside>
 
-        <!-- ÁREA DE TRABAJO PRINCIPAL (DASHBOARD CON ESPACIOS EN BLANCO PARA DATOS FUTUROS) -->
+        <!-- ÁREA DE TRABAJO PRINCIPAL (DASHBOARD) -->
         <main class="area-trabajo-admin flex-grow-1 p-3 p-md-4">
 
             <!-- TÍTULO SÚPER GRANDE ARRIBA DE "LA OFICINA BAR" -->
@@ -171,7 +171,7 @@
                     </div>
                     <div class="palabra-bar-gigante-admin">BAR</div>
                 </div>
-                <p class="eslogan-marca-admin mt-2 mb-0">.</p>
+                <p class="eslogan-marca-admin mt-2 mb-0">Administra • Optimiza • Destaca</p>
             </div>
 
             <!-- ENCABEZADO DEL DASHBOARD -->
@@ -335,10 +335,32 @@
 
     <!-- PIE DE PÁGINA DEL PANEL -->
     <footer class="footer-admin bg-dark text-white py-2 px-3 text-center">
-        <span>LA OFICINA BAR</span>
+        <span>LA OFICINA BAR · OPTIBAR</span>
     </footer>
 
-    <!-- Bootstrap Bundle local (necesario para los menús desplegables .collapse) -->
-    <script src="estilos_css/bootstrap.bundle.min.js"></script>
+    <!-- Control de despliegue del menú lateral -->
+    <script>
+        // Abrir/cerrar submenús laterales al hacer clic
+        document.querySelectorAll('.btn-grupo-sidebar').forEach(function (boton) {
+            boton.addEventListener('click', function () {
+                const targetId = this.getAttribute('data-target');
+                const panelSubmenu = document.getElementById(targetId);
+                if (!panelSubmenu) return;
+
+                const estaAbierto = panelSubmenu.classList.contains('abierto');
+                panelSubmenu.classList.toggle('abierto', !estaAbierto);
+                this.setAttribute('aria-expanded', String(!estaAbierto));
+            });
+        });
+
+        // Toggle menú lateral en pantallas pequeñas
+        const btnToggle = document.getElementById('btnToggleSidebar');
+        const sidebarAdmin = document.getElementById('sidebarAdmin');
+        if (btnToggle && sidebarAdmin) {
+            btnToggle.addEventListener('click', function () {
+                sidebarAdmin.classList.toggle('abierto');
+            });
+        }
+    </script>
 </body>
 </html>

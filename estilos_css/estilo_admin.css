@@ -6,7 +6,7 @@ body.cuerpo-admin {
     margin: 0;
 }
 
-/* Barra superior más gruesa y con textos destacados */
+/* Barra superior más gruesa */
 .barra-superior-admin {
     min-height: 76px;
     border-bottom: 4px solid #d4a373;
@@ -18,36 +18,29 @@ body.cuerpo-admin {
     letter-spacing: -0.5px;
 }
 
-.submarca-barra {
-    font-size: 0.92rem;
-    color: #d4a373;
-    letter-spacing: 0.3px;
-}
-
-/* Ícono grandecito de perfil para Administrador */
-.icono-perfil-admin {
+/* Ícono de persona suelto (sin recuadro) */
+.icono-perfil-suelto {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 46px;
-    height: 46px;
-    background-color: #d8d9db;
-    border: 2px solid #d4a373;
-    border-radius: 8px;
+    background: transparent;
+    border: none;
+    padding: 0;
 }
 
-.btn-salir-admin {
-    background-color: #343a40;
+/* Enlace de texto "Cerrar sesión" (sin forma de botón) */
+.enlace-cerrar-sesion {
     color: #ffffff;
-    border: 2px solid #d4a373;
-    font-size: 0.88rem;
-    padding: 0.42rem 0.9rem;
-    border-radius: 6px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-size: 0.95rem;
+    text-decoration: none;
 }
 
-.btn-salir-admin:hover {
-    background-color: #d4a373;
-    color: #111111;
+.enlace-cerrar-sesion:hover {
+    color: #d4a373;
+    text-decoration: underline;
 }
 
 .btn-menu-movil {
@@ -110,6 +103,7 @@ body.cuerpo-admin {
     align-items: center;
     justify-content: space-between;
     text-align: left;
+    cursor: pointer;
     transition: background-color 0.15s ease;
 }
 
@@ -127,6 +121,15 @@ body.cuerpo-admin {
     flex-shrink: 0;
 }
 
+/* Contenedor desplegable controlado por clic */
+.subgrupo-desplegable {
+    display: none;
+}
+
+.subgrupo-desplegable.abierto {
+    display: block;
+}
+
 .lista-subopciones {
     list-style: none;
     margin: 0.15rem 0 0.4rem;
@@ -135,7 +138,7 @@ body.cuerpo-admin {
 
 .subopcion-link {
     display: block;
-    padding: 0.32rem 0.55rem;
+    padding: 0.34rem 0.55rem;
     font-size: 0.74rem;
     color: #343a40;
     text-decoration: none;
