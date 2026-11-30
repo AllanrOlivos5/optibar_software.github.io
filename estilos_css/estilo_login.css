@@ -84,20 +84,20 @@ body.fondo-crema-login {
     color: #212529;
 }
 
-/* Divisor vertical en escritorio */
+/* Divisor vertical central en tono anaranjado/ámbar */
 .divisor-vertical-login {
-    width: 1.5px;
-    min-height: 430px;
-    background-color: #c8beaa;
+    width: 2px;
+    min-height: 440px;
+    background-color: #d4a373;
 }
 
 /* Tarjeta igualada al estilo del formulario de registro */
 .caja-formulario-login {
     background-color: #eceef0;
-    border: 1px solid #d4d7dc;
+    border: 1.5px solid #9aa0a6;
     border-radius: 12px;
     padding: 2rem 2.2rem;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
     font-family: 'Arial Black', Gadget, sans-serif;
 }
 
@@ -125,7 +125,7 @@ body.fondo-crema-login {
     font-size: 0.84rem;
     background-color: #cfd3d7 !important;
     color: #1f2328 !important;
-    border: 1.5px solid #9aa0a6 !important;
+    border: 1.5px solid #5c636a !important;
     border-radius: 6px !important;
     padding: 0.55rem 0.75rem;
 }
