@@ -182,10 +182,12 @@ button.btn-circulo-menu,
 }
 
 /* Fila superior de enlaces de solo texto con línea inferior al hacer hover */
+nav.barra-enlaces-subrayado,
 .barra-enlaces-subrayado {
-    display: flex;
+    display: flex !important;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-around !important;
+    width: 100%;
     flex-wrap: wrap;
     gap: 1.5rem;
     padding: 0.25rem 0 0.75rem;
@@ -200,10 +202,11 @@ a.boton-palabra-linea,
     font-weight: 500;
     color: #1f1f1f !important;
     text-decoration: none !important;
-    padding: 0.25rem 1.8rem 0.45rem;
+    padding: 0.25rem 2.2rem 0.45rem;
     transition: color 0.2s ease;
 }
 
+a.boton-palabra-linea::after,
 .boton-palabra-linea::after {
     content: "";
     position: absolute;
@@ -217,11 +220,16 @@ a.boton-palabra-linea,
     transition: transform 0.22s ease;
 }
 
+a.boton-palabra-linea:hover,
+a.boton-palabra-linea:focus-visible,
 .boton-palabra-linea:hover,
 .boton-palabra-linea:focus-visible {
     color: #000000 !important;
+    text-decoration: none !important;
 }
 
+a.boton-palabra-linea:hover::after,
+a.boton-palabra-linea:focus-visible::after,
 .boton-palabra-linea:hover::after,
 .boton-palabra-linea:focus-visible::after {
     transform: scaleX(1);
@@ -255,8 +263,9 @@ a.boton-palabra-linea,
         width: 45%;
     }
 
+    nav.barra-enlaces-subrayado,
     .barra-enlaces-subrayado {
-        justify-content: center;
+        justify-content: center !important;
         gap: 1rem 2rem;
     }
 
