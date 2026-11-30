@@ -106,26 +106,26 @@ body.fondo-crema-login {
 
 .titulo-form-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.65rem;
+    font-size: 1.95rem;
     color: #1f2328;
 }
 
 .subtitulo-form-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.0rem;
+    font-size: 1.05rem;
     color: #4b525a;
 }
 
 .etiqueta-campo-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.0rem;
+    font-size: 1.05rem;
     color: #1f2328;
     margin-bottom: 0.55rem;
 }
 
 .campo-input-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.0rem;
+    font-size: 1.05rem;
     width: 100% !important;
     background-color: #cfd3d7 !important;
     color: #1f2328 !important;
@@ -142,20 +142,20 @@ body.fondo-crema-login {
 
 .enlace-auxiliar-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.0rem;
+    font-size: 1.05rem;
     color: #0d6efd;
     text-decoration: underline;
 }
 
 .texto-registro-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.0rem;
+    font-size: 1.05rem;
     color: #1f2328;
 }
 
 .btn-ingresar-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.0rem;
+    font-size: 1.05rem;
     background-color: #212529;
     color: #ffffff;
     border: 1px solid #212529;
