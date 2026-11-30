@@ -5,25 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OptiBar - Iniciar Sesión</title>
 
+    <!-- Fuente Alex Brush para el logotipo de La Oficina -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet">
+
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
-    <!-- Hoja de estilos del login -->
-    <link rel="stylesheet" href="estilos_css/estilo_login.css">
+    <!-- Hoja de estilos exclusiva del login -->
+    <link rel="stylesheet" href="estilos_css/estilo_login.css?v=1">
 </head>
-<body class="fondo-bar-calido d-flex flex-column min-vh-100">
+<body class="fondo-crema-login d-flex flex-column min-vh-100">
 
-    <!-- BARRA DE NAVEGACIÓN -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
-        <div class="container-fluid d-flex align-items-center justify-content-between">
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2 barra-superior-login">
+        <div class="container-fluid d-flex align-items-center justify-content-between gap-3">
 
-            <!-- MARCA PRINCIPAL IZQUIERDA -->
-            <a class="navbar-brand fw-bold fs-3 text-white m-0" href="index.html">OPTIBAR</a>
+            <!-- MARCA IZQUIERDA -->
+            <a class="navbar-brand titulo-marca-izq text-white m-0 p-0" href="index.html">OPTIBAR</a>
 
             <!-- DERECHA: OPTIBAR + SLOGAN + ENLACES DE NAVEGACIÓN -->
-            <div class="d-flex align-items-center gap-3">
-                <div class="text-end marca-superior-derecha">
+            <div class="d-flex align-items-center gap-3 ms-auto">
+                <div class="text-end marca-superior-derecha d-none d-md-block">
                     <h6 class="titulo-optibar-header fw-bold">OPTIBAR</h6>
-                    <p class="eslogan-optibar-header fw-bold text-uppercase"> administra • optimiza • destaca</p>
+                    <p class="eslogan-optibar-header fw-bold text-uppercase">Administra • Optimiza • Destaca</p>
                 </div>
 
                 <ul class="navbar-nav flex-row gap-3 m-0 align-items-center">
@@ -39,82 +44,69 @@
         </div>
     </nav>
 
-    <!-- CONTENEDOR PRINCIPAL DEL LOGIN -->
-    <div class="container mt-3 mb-4 flex-grow-1 d-flex align-items-center">
-        <div class="row w-100 d-flex align-items-stretch contenedor-altura-completa">
+    <!-- CUERPO PRINCIPAL DEL LOGIN -->
+    <main class="zona-principal-login flex-grow-1 d-flex align-items-center py-4">
+        <div class="container">
+            <div class="row align-items-center g-4">
 
-            <!-- COLUMNA IZQUIERDA: Caja oscura con la marca -->
-            <div class="col-md-6 border-divider-vertical d-flex align-items-center justify-content-center p-3">
-                <div class="caja-titulo-marca-oscura text-center">
-                    <h1 class="fw-bold mb-3 titulo-optibar-imponente">OPTIBAR</h1>
-                    <p class="fs-4 text-light text-uppercase mb-3">BAR LA OFICINA</p>
-                    <p class="texto-eslogan-beige fw-bold mb-0">Administra • Optimiza • Destaca</p>
+                <!-- COLUMNA IZQUIERDA: LA OFICINA + BAR AL LADO MUY GRANDE + ESLOGAN -->
+                <div class="col-12 col-lg-6 d-flex flex-column align-items-center justify-content-center text-center">
+                    <div class="bloque-marca-login d-flex align-items-baseline justify-content-center flex-wrap gap-3">
+                        <span class="marca-la-oficina-login">La Oficina</span>
+                        <span class="marca-bar-gigante-login">BAR</span>
+                    </div>
+                    <p class="subtitulo-eslogan-login mt-2 mb-0">Administra • Optimiza • Destaca</p>
                 </div>
-            </div>
 
-            <!-- COLUMNA DERECHA: Formulario de Login -->
-            <div class="col-md-6 d-flex align-items-center p-3 p-md-4">
-                <div class="w-100 p-4 caja-formulario-gris shadow-sm">
+                <!-- DIVISOR VERTICAL EN ESCRITORIO -->
+                <div class="col-lg-1 d-none d-lg-flex justify-content-center">
+                    <div class="divisor-vertical-login"></div>
+                </div>
 
-                    <h4 class="fw-bold mb-1 text-dark">Iniciar Sesión</h4>
-                    <p class="mb-3 text-muted texto-arial-black" style="font-size: 0.75rem;">
-                        Selecciona tu rol para simular el ingreso a su interfaz
-                    </p>
+                <!-- COLUMNA DERECHA: FORMULARIO DE INICIAR SESIÓN -->
+                <div class="col-12 col-lg-5">
+                    <div class="caja-formulario-login">
+                        <h2 class="titulo-form-login mb-1">Iniciar Sesión</h2>
+                        <p class="subtitulo-form-login mb-3">Ingresa tus datos para acceder al sistema</p>
 
-                    <form id="formLoginSimulado" novalidate>
-                        <div class="mb-2">
-                            <label for="rolIngreso" class="form-label fw-bold small mb-1">Ingresar como:</label>
-                            <select id="rolIngreso" name="rol" class="form-select form-select-sm input-fondo-oscuro">
-                                <option value="administrador" selected>Administrador</option>
-                                <option value="cliente">Cliente</option>
-                                <option value="empleado">Empleado</option>
-                                <option value="conductor">Conductor Elegido</option>
-                            </select>
-                        </div>
-
-                        <div class="mb-2">
-                            <label for="tipoDocumento" class="form-label fw-bold small mb-1">Tipo de Documento:</label>
-                            <select id="tipoDocumento" name="tipo_documento" class="form-select form-select-sm input-fondo-oscuro">
-                                <option selected>Cédula de Ciudadanía</option>
-                                <option value="CE">Cédula de Extranjería</option>
-                                <option value="PAS">Pasaporte</option>
-                            </select>
-                        </div>
-
-                        <div class="mb-2">
-                            <label for="numeroDocumento" class="form-label fw-bold small mb-1">Número de documento:</label>
-                            <input id="numeroDocumento" name="numero_documento" type="text" inputmode="numeric" class="form-control form-control-sm input-fondo-oscuro" placeholder="Simulación (opcional)">
-                        </div>
-
-                        <div class="mb-3">
-                            <label for="passwordUsuario" class="form-label fw-bold small mb-1">Password:</label>
-                            <input id="passwordUsuario" name="password" type="password" class="form-control form-control-sm input-fondo-oscuro" placeholder="Simulación (opcional)">
-                        </div>
-
-                        <div class="mb-3 d-flex flex-column gap-1">
-                            <a href="recuperacion_password.html" class="text-primary fw-bold small text-decoration-underline">
-                                Olvidé mi contraseña
-                            </a>
-                            <div>
-                                <span class="small">¿No tienes cuenta? </span>
-                                <a href="registro_usuarios.html" class="text-primary fw-bold small text-decoration-underline">
-                                    Regístrate aquí
-                                </a>
+                        <form action="#" method="post">
+                            <div class="mb-3">
+                                <label for="tipoDocumento" class="form-label etiqueta-campo-login">Tipo de Documento:</label>
+                                <select id="tipoDocumento" name="tipoDocumento" class="form-select campo-input-login">
+                                    <option value="CC" selected>Cédula de Ciudadanía</option>
+                                    <option value="CE">Cédula de Extranjería</option>
+                                    <option value="TI">Tarjeta de Identidad</option>
+                                    <option value="PP">Pasaporte</option>
+                                </select>
                             </div>
-                        </div>
 
-                        <div class="text-end">
-                            <button type="submit" class="btn btn-dark btn-sm px-4 py-1 fw-bold">
-                                Ingresar
-                            </button>
-                        </div>
-                    </form>
+                            <div class="mb-3">
+                                <label for="numeroDocumento" class="form-label etiqueta-campo-login">Número de documento:</label>
+                                <input type="text" id="numeroDocumento" name="numeroDocumento" class="form-control campo-input-login" required>
+                            </div>
 
+                            <div class="mb-2">
+                                <label for="password" class="form-label etiqueta-campo-login">Password:</label>
+                                <input type="password" id="password" name="password" class="form-control campo-input-login" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <a href="#recuperar" class="enlace-auxiliar-login">Olvidé mi contraseña</a>
+                            </div>
+
+                            <div class="d-flex align-items-center justify-content-between gap-2">
+                                <p class="texto-registro-login m-0">
+                                    No tienes cuenta? <a href="#registro" class="enlace-auxiliar-login">Regístrate aquí</a>
+                                </p>
+                                <button type="submit" class="btn-ingresar-login">Ingresar</button>
+                            </div>
+                        </form>
+                    </div>
                 </div>
-            </div>
 
+            </div>
         </div>
-    </div>
+    </main>
 
     <!-- SECCIÓN CONÓCENOS (FOOTER) -->
     <footer class="footer-conocenos py-3 mt-auto">
@@ -122,39 +114,20 @@
             <div class="row align-items-center">
                 <div class="col-md-4 mb-2 mb-md-0">
                     <h3 class="fw-bold text-uppercase mb-1">CONÓCENOS</h3>
-                    <p class="text-muted mb-0">OptiBar - Sistema de gestión para el bar La Oficina.</p>
                 </div>
                 <div class="col-md-4 mb-2 mb-md-0">
-                    <h6 class="fw-bold text-uppercase mb-1">Contacto</h6>
+                    <h6 class="fw-bold text-uppercase mb-1">CONTACTO</h6>
                     <p class="mb-0">Teléfono:</p>
                     <p class="mb-0">Dirección:</p>
                 </div>
                 <div class="col-md-4">
-                    <h6 class="fw-bold text-uppercase mb-1">Redes Sociales</h6>
+                    <h6 class="fw-bold text-uppercase mb-1">REDES SOCIALES</h6>
                     <p class="mb-0">Instagram:</p>
                     <p class="mb-0">TikTok:</p>
                 </div>
             </div>
         </div>
     </footer>
-
-    <!-- Simulación de redirección por rol -->
-    <script>
-        document.getElementById('formLoginSimulado').addEventListener('submit', function (event) {
-            event.preventDefault();
-
-            const rolSeleccionado = document.getElementById('rolIngreso').value;
-
-            const destinoPorRol = {
-                administrador: 'inicio_admin.html',
-                cliente: 'inicio_cliente.html',
-                empleado: 'inicio_empleado.html',
-                conductor: 'inicio_conductor.html'
-            };
-
-            window.location.href = destinoPorRol[rolSeleccionado] || 'inicio_admin.html';
-        });
-    </script>
 
 </body>
 </html>

@@ -1,68 +1,26 @@
-/* Tipografía Arial Black general */
-body {
+/* Tipografía general */
+body.fondo-crema-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-}
-
-.texto-arial-black {
-    font-family: 'Arial Black', Gadget, sans-serif;
-}
-
-/* Fondo cálido ambiente bar */
-.fondo-bar-calido {
-    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
+    background-color: #f6f1df !important;
     min-height: 100vh;
+    margin: 0;
 }
 
-/* Contenedor principal */
-.contenedor-altura-completa {
-    min-height: 62vh;
+/* Barra superior */
+.barra-superior-login {
+    z-index: 1050;
 }
 
-/* Línea divisoria vertical */
-.border-divider-vertical {
-    border-right: 3px solid #d4a373;
+.titulo-marca-izq {
+    font-size: 1.45rem;
+    letter-spacing: -0.5px;
 }
 
-/* Cuadro grande del formulario en gris claro */
-.caja-formulario-gris {
-    background-color: #e9ecef !important;
-    border: 2px solid #ced4da;
-    border-radius: 8px;
-}
-
-/* Campos de entrada en gris más oscuro */
-.input-fondo-oscuro {
-    background-color: #ced4da !important;
-    border: 2px solid #6c757d !important;
-    color: #212529 !important;
-    font-weight: bold;
-}
-
-/* Caja oscura de la marca a la izquierda */
-.caja-titulo-marca-oscura {
-    background-color: #343a40;
-    color: #ffffff;
-    border: 3px solid #212529;
-    border-radius: 12px;
-    padding: 40px 20px;
-    width: 100%;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-}
-
-.titulo-optibar-imponente {
-    font-size: 4.8rem;
-    letter-spacing: -1px;
-    line-height: 1;
+.nav-link {
     white-space: nowrap;
-    color: #ffffff !important;
 }
 
-.texto-eslogan-beige {
-    color: #f4ebd0 !important;
-    font-size: 1.1rem;
-}
-
-/* Marca y eslogan en la esquina superior derecha del Navbar */
+/* Marca y eslogan en la esquina superior derecha */
 .marca-superior-derecha {
     line-height: 1.1;
     white-space: nowrap;
@@ -82,16 +40,134 @@ body {
     letter-spacing: 0.5px;
 }
 
-/* Enlaces del navbar de corrido */
-.nav-link {
-    white-space: nowrap;
+/* Zona principal del login */
+.zona-principal-login {
+    background-color: #f6f1df;
 }
 
-/* FOOTER ESTÁNDAR */
+/* Bloque izquierdo: "La Oficina" + "BAR" al lado muy grande */
+.bloque-marca-login {
+    line-height: 1;
+}
+
+.marca-la-oficina-login {
+    font-family: 'Alex Brush', cursive;
+    font-size: 5.5rem;
+    line-height: 0.9;
+    font-weight: 400;
+    color: #212529;
+}
+
+.marca-bar-gigante-login {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 5.2rem;
+    line-height: 0.9;
+    font-weight: 900;
+    color: #212529;
+    letter-spacing: -2px;
+}
+
+.subtitulo-eslogan-login {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #343a40;
+}
+
+/* Divisor vertical en escritorio */
+.divisor-vertical-login {
+    width: 1.5px;
+    min-height: 340px;
+    background-color: #212529;
+}
+
+/* Tarjeta derecha del formulario */
+.caja-formulario-login {
+    background-color: #e9e4d2;
+    border: 1.5px solid #212529;
+    border-radius: 6px;
+    padding: 1.5rem 1.6rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.titulo-form-login {
+    font-family: Arial, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #212529;
+}
+
+.subtitulo-form-login {
+    font-family: Arial, sans-serif;
+    font-size: 0.78rem;
+    color: #495057;
+}
+
+.etiqueta-campo-login {
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 0.35rem;
+}
+
+.campo-input-login {
+    font-family: Arial, sans-serif;
+    font-size: 0.88rem;
+    background-color: #ffffff !important;
+    color: #212529 !important;
+    border: 1.5px solid #212529 !important;
+    border-radius: 4px !important;
+    padding: 0.45rem 0.65rem;
+}
+
+.campo-input-login:focus {
+    border-color: #d4a373 !important;
+    box-shadow: 0 0 0 0.15rem rgba(212, 163, 115, 0.35) !important;
+}
+
+.enlace-auxiliar-login {
+    font-family: Arial, sans-serif;
+    font-size: 0.76rem;
+    color: #0d6efd;
+    text-decoration: underline;
+}
+
+.enlace-auxiliar-login:hover {
+    color: #0a58ca;
+}
+
+.texto-registro-login {
+    font-family: Arial, sans-serif;
+    font-size: 0.76rem;
+    color: #212529;
+}
+
+.btn-ingresar-login {
+    font-family: Arial, sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    background-color: #ffffff;
+    color: #212529;
+    border: 1.5px solid #212529;
+    border-radius: 4px;
+    padding: 0.35rem 1.1rem;
+    box-shadow: 2px 2px 0 #212529;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-ingresar-login:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-1px);
+}
+
+/* Footer estándar */
 .footer-conocenos {
     background-color: #212529 !important;
     color: #f8f9fa !important;
     border-top: 3px solid #d4a373;
+    z-index: 1045;
 }
 
 .footer-conocenos h3 {
@@ -104,17 +180,17 @@ body {
 }
 
 .footer-conocenos p {
-    font-size: 0.68rem;
-    line-height: 1.4;
+    font-size: 0.65rem;
+    line-height: 1.3;
 }
 
-@media (max-width: 767.98px) {
-    .border-divider-vertical {
-        border-right: none;
-        border-bottom: 3px solid #d4a373;
+/* Ajuste responsivo */
+@media (max-width: 991.98px) {
+    .marca-la-oficina-login {
+        font-size: 4.2rem;
     }
 
-    .titulo-optibar-imponente {
-        font-size: 3rem;
+    .marca-bar-gigante-login {
+        font-size: 3.8rem;
     }
 }
