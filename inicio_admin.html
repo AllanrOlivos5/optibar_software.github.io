@@ -8,7 +8,7 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del panel administrador -->
-    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=5">
+    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=6">
 </head>
 <body class="cuerpo-admin d-flex flex-column min-vh-100">
 
@@ -37,17 +37,16 @@
     <!-- CONTENEDOR PRINCIPAL: MENÚ LATERAL + ÁREA DE TRABAJO -->
     <div class="contenedor-panel-admin d-flex flex-grow-1">
 
-        <!-- MENÚ LATERAL DESPLEGABLE (CON CÍRCULOS NEGROS) -->
+        <!-- MENÚ LATERAL DESPLEGABLE -->
         <aside id="sidebarAdmin" class="sidebar-admin">
             <div class="sidebar-encabezado">
                 <span class="titulo-sidebar-superior">PANEL ADMINISTRATIVO</span>
             </div>
 
-            <!-- INICIO (ACTIVO) -->
+            <!-- INICIO (SIN ETIQUETA ACTIVO) -->
             <div class="px-2 pt-2 pb-1">
-                <button type="button" class="item-inicio-activo w-100 d-flex align-items-center justify-content-between" data-seccion="inicio">
+                <button type="button" class="item-inicio-menu w-100 d-flex align-items-center justify-content-between" data-seccion="inicio">
                     <span>Inicio</span>
-                    <span class="etiqueta-activo">Activo</span>
                 </button>
             </div>
 
@@ -236,10 +235,19 @@
                         <p class="descripcion-seccion mb-0">Comportamiento de las ventas de LA OFICINA BAR</p>
                     </div>
 
-                    <div class="d-flex gap-2" role="group" aria-label="Periodo de ventas">
-                        <button type="button" class="btn-periodo activo" data-periodo="dia">Día</button>
-                        <button type="button" class="btn-periodo" data-periodo="semana">Semana</button>
-                        <button type="button" class="btn-periodo" data-periodo="mes">Mes</button>
+                    <div class="d-flex gap-3" role="group" aria-label="Periodo de ventas">
+                        <button type="button" class="opcion-periodo-punto" data-periodo="dia">
+                            <span>Día</span>
+                            <span class="circulito-abajo" aria-hidden="true"></span>
+                        </button>
+                        <button type="button" class="opcion-periodo-punto" data-periodo="semana">
+                            <span>Semana</span>
+                            <span class="circulito-abajo" aria-hidden="true"></span>
+                        </button>
+                        <button type="button" class="opcion-periodo-punto" data-periodo="mes">
+                            <span>Mes</span>
+                            <span class="circulito-abajo" aria-hidden="true"></span>
+                        </button>
                     </div>
                 </div>
 

@@ -78,22 +78,18 @@ body.cuerpo-admin {
     letter-spacing: 0.4px;
 }
 
-.item-inicio-activo {
-    background-color: #ffffff;
+.item-inicio-menu {
+    background-color: transparent;
     color: #111111;
-    border: 2px solid #d4a373;
+    border: none;
     border-radius: 8px;
     padding: 0.55rem 0.75rem;
     font-size: 0.85rem;
     text-align: left;
 }
 
-.etiqueta-activo {
-    background-color: #d4a373;
-    color: #111111;
-    font-size: 0.65rem;
-    padding: 0.15rem 0.45rem;
-    border-radius: 5px;
+.item-inicio-menu:hover {
+    background-color: #dfe3e7;
 }
 
 .categoria-sidebar {
@@ -262,22 +258,26 @@ body.cuerpo-admin {
     color: #4b525a;
 }
 
-/* Botones Día / Semana / Mes */
-.btn-periodo {
-    background-color: #cfd3d7;
+/* Opciones Día / Semana / Mes sin recuadro y con circulito abajo */
+.opcion-periodo-punto {
+    background: transparent;
+    border: none;
+    padding: 0.1rem 0.25rem;
+    font-size: 0.78rem;
     color: #1f2328;
-    border: 2px solid #5c636a;
-    border-radius: 6px;
-    padding: 0.28rem 0.75rem;
-    font-size: 0.75rem;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.28rem;
     cursor: pointer;
 }
 
-.btn-periodo.activo,
-.btn-periodo:hover {
-    background-color: #212529;
-    color: #ffffff;
-    border-color: #212529;
+.circulito-abajo {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #111111;
+    display: inline-block;
 }
 
 .resumen-ventas-valor {
