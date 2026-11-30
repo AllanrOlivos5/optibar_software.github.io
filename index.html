@@ -7,8 +7,7 @@
 
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
-
-    <!-- Hoja de estilos exclusiva del index (verifica que la carpeta y el nombre coincidan con tu proyecto) -->
+    <!-- Hoja de estilos exclusiva del index -->
     <link rel="stylesheet" href="estilos_css/estilo_index.css">
 </head>
 <body class="fondo-crema-index d-flex flex-column min-vh-100">
@@ -31,7 +30,7 @@
             <div class="d-flex align-items-center gap-3">
                 <div class="text-end marca-superior-derecha d-none d-md-block">
                     <h6 class="titulo-optibar-header fw-bold">OPTIBAR</h6>
-                    <p class="eslogan-optibar-header fw-bold text-uppercase"> administra • optimiza • destaca </p>
+                    <p class="eslogan-optibar-header fw-bold text-uppercase">Administra • Optimiza • Destaca</p>
                 </div>
 
                 <ul class="navbar-nav flex-row gap-3 m-0 align-items-center">
@@ -47,20 +46,22 @@
         </div>
     </nav>
 
-    <!-- CONTENEDOR PRINCIPAL CON PANEL LATERAL IZQUIERDO DESPLEGABLE POR HOVER -->
-    <main class="zona-principal-index flex-grow-1 position-relative">
+    <!-- CUERPO PRINCIPAL CON FRANJA LATERAL IZQUIERDA Y PANEL DESPLEGABLE POR HOVER -->
+    <main class="zona-principal-index flex-grow-1 d-flex position-relative">
 
-        <!-- CONTENEDOR DE LAS 3 LÍNEAS + PANEL LATERAL (SE ACTIVA AL PASAR EL CURSOR) -->
-        <div class="panel-hover-contenedor">
-            <button type="button" class="btn-lineas-menu" aria-label="Abrir menú lateral">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+        <!-- FRANJA/RECUADRO IZQUIERDO QUE BAJA CON EL BOTÓN DE 3 LÍNEAS Y DESPLIEGA AL PASAR EL CURSOR -->
+        <div class="franja-panel-hover">
+            <div class="barra-vertical-izquierda">
+                <button type="button" class="btn-lineas-menu" aria-label="Abrir menú lateral">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
 
-            <aside class="panel-lateral-izquierdo" aria-label="Menú lateral de secciones">
+            <aside class="panel-desplegable-hover" aria-label="Menú lateral de secciones">
                 <div class="panel-lateral-encabezado">
-                    <span class="panel-lateral-titulo">Explorar</span>
+                    <span class="panel-lateral-titulo">Panel</span>
                 </div>
 
                 <ul class="panel-lateral-lista">
@@ -75,7 +76,7 @@
         </div>
 
         <!-- ÁREA CENTRAL DEL INDEX -->
-        <div class="container py-4">
+        <div class="container py-4 flex-grow-1">
             <!-- Espacio libre para contenido principal -->
         </div>
 
@@ -91,7 +92,7 @@
                 </div>
                 <div class="col-md-4 mb-2 mb-md-0">
                     <h6 class="fw-bold text-uppercase mb-1">Contacto</h6>
-                    <p class="mb-0">Teléfono:</p>
+                    <p class="mb-0">Teléfono:67</p>
                     <p class="mb-0">Dirección:</p>
                 </div>
                 <div class="col-md-4">
