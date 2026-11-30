@@ -8,7 +8,7 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del registro -->
-    <link rel="stylesheet" href="estilos_css/registro_usuarios.css?v=1">
+    <link rel="stylesheet" href="estilos_css/registro_usuarios.css?v=2">
 </head>
 <body class="fondo-crema-registro d-flex flex-column min-vh-100">
 
@@ -67,7 +67,7 @@
                         <h2 class="titulo-form-registro mb-1">Registro de Usuario</h2>
                         <p class="subtitulo-form-registro mb-3">Crea tu cuenta para disfrutar de OptiBar</p>
 
-                        <form action="#" method="post">
+                        <form id="formRegistroSimulado" action="#" method="post">
                             <div class="row g-2 mb-3">
                                 <div class="col-12 col-sm-6">
                                     <label for="nombres" class="form-label etiqueta-campo-registro">Nombres:</label>
@@ -141,6 +141,14 @@
             </div>
         </div>
     </footer>
+
+    <!-- Simulación de registro y redirección a Iniciar Sesión -->
+    <script>
+        document.getElementById('formRegistroSimulado').addEventListener('submit', function (event) {
+            event.preventDefault();
+            window.location.href = 'login_usuarios.html';
+        });
+    </script>
 
 </body>
 </html>
