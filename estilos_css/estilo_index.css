@@ -92,20 +92,29 @@ body {
     z-index: 1042;
 }
 
-/* Círculo negro dentro de la franja izquierda */
+/* Círculo negro sólido dentro de la franja izquierda */
+button.btn-circulo-menu,
 .btn-circulo-menu {
-    width: 14px;
-    height: 14px;
-    padding: 0;
-    border: none;
-    border-radius: 50%;
-    background-color: #111111;
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    display: inline-block !important;
+    width: 14px !important;
+    height: 14px !important;
+    min-width: 14px !important;
+    min-height: 14px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background-color: #111111 !important;
+    box-shadow: none !important;
     cursor: pointer;
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
+.franja-panel-hover:hover button.btn-circulo-menu,
 .franja-panel-hover:hover .btn-circulo-menu {
-    background-color: #212529;
+    background-color: #000000 !important;
     transform: scale(1.15);
 }
 
