@@ -6,37 +6,38 @@ body.cuerpo-admin {
     margin: 0;
 }
 
-/* Barra superior */
+/* Barra superior más gruesa y con textos destacados */
 .barra-superior-admin {
-    border-bottom: 3px solid #d4a373;
+    min-height: 76px;
+    border-bottom: 4px solid #d4a373;
     z-index: 1050;
 }
 
 .marca-barra-admin {
-    font-size: 1.25rem;
+    font-size: 1.55rem;
     letter-spacing: -0.5px;
 }
 
 .submarca-barra {
-    font-size: 0.75rem;
+    font-size: 0.92rem;
     color: #d4a373;
-    letter-spacing: 0;
+    letter-spacing: 0.3px;
 }
 
 .insignia-rol-admin {
     background-color: #d4a373;
     color: #111111;
-    font-size: 0.75rem;
-    padding: 0.3rem 0.7rem;
+    font-size: 0.88rem;
+    padding: 0.42rem 0.9rem;
     border-radius: 6px;
 }
 
 .btn-salir-admin {
     background-color: #343a40;
     color: #ffffff;
-    border: 1.5px solid #d4a373;
-    font-size: 0.75rem;
-    padding: 0.28rem 0.65rem;
+    border: 2px solid #d4a373;
+    font-size: 0.88rem;
+    padding: 0.38rem 0.85rem;
     border-radius: 6px;
 }
 
@@ -48,10 +49,10 @@ body.cuerpo-admin {
 .btn-menu-movil {
     background-color: #343a40;
     color: #ffffff;
-    border: 1.5px solid #d4a373;
+    border: 2px solid #d4a373;
     border-radius: 6px;
-    padding: 0.2rem 0.55rem;
-    font-size: 0.75rem;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.85rem;
 }
 
 /* Menú lateral desplegable */
@@ -116,9 +117,14 @@ body.cuerpo-admin {
     background-color: #dfe3e7;
 }
 
-.flecha-desplegable {
-    font-size: 0.95rem;
-    color: #343a40;
+/* Círculo negro en opciones desplegables del menú */
+.circulo-negro-menu {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #111111;
+    flex-shrink: 0;
 }
 
 .lista-subopciones {
@@ -361,7 +367,7 @@ body.cuerpo-admin {
 @media (max-width: 991.98px) {
     .sidebar-admin {
         position: fixed;
-        top: 52px;
+        top: 76px;
         left: -280px;
         bottom: 0;
         z-index: 1040;
