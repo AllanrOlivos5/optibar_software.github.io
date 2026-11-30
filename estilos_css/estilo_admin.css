@@ -24,12 +24,16 @@ body.cuerpo-admin {
     letter-spacing: 0.3px;
 }
 
-.insignia-rol-admin {
-    background-color: #d4a373;
-    color: #111111;
-    font-size: 0.88rem;
-    padding: 0.42rem 0.9rem;
-    border-radius: 6px;
+/* Ícono grandecito de perfil para Administrador */
+.icono-perfil-admin {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    background-color: #d8d9db;
+    border: 2px solid #d4a373;
+    border-radius: 8px;
 }
 
 .btn-salir-admin {
@@ -37,7 +41,7 @@ body.cuerpo-admin {
     color: #ffffff;
     border: 2px solid #d4a373;
     font-size: 0.88rem;
-    padding: 0.38rem 0.85rem;
+    padding: 0.42rem 0.9rem;
     border-radius: 6px;
 }
 

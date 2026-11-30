@@ -8,11 +8,11 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del panel administrador -->
-    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=3">
+    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=4">
 </head>
 <body class="cuerpo-admin d-flex flex-column min-vh-100">
 
-    <!-- BARRA SUPERIOR MÁS GRUESA Y CON TEXTOS MÁS GRANDES -->
+    <!-- BARRA SUPERIOR CON ÍCONO DE PERFIL GRANDE Y BOTÓN CERRAR SESIÓN -->
     <header class="barra-superior-admin bg-dark text-white px-4 py-3 d-flex align-items-center justify-content-between">
         <div class="d-flex align-items-center gap-3">
             <button type="button" id="btnToggleSidebar" class="btn-menu-movil d-lg-none" aria-label="Abrir menú">
@@ -24,8 +24,13 @@
         </div>
 
         <div class="d-flex align-items-center gap-3">
-            <span class="insignia-rol-admin">Administrador</span>
-            <a href="login_usuarios.html" class="btn-salir-admin text-decoration-none" title="Cerrar sesión">Salir</a>
+            <span class="icono-perfil-admin" title="Administrador" aria-label="Administrador">
+                <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-hidden="true">
+                    <circle cx="32" cy="21" r="11" fill="#111111" />
+                    <path d="M10 53 C10 38, 20 33, 32 33 C44 33, 54 38, 54 53 Z" fill="#111111" />
+                </svg>
+            </span>
+            <a href="login_usuarios.html" class="btn-salir-admin text-decoration-none" title="Cerrar sesión">Cerrar sesión</a>
         </div>
     </header>
 
