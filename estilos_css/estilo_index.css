@@ -1,4 +1,4 @@
-/* Tipografía Arial Black general */
+/* Tipografía general */
 body {
     font-family: 'Arial Black', Gadget, sans-serif;
 }
@@ -7,25 +7,33 @@ body {
     font-family: 'Arial Black', Gadget, sans-serif;
 }
 
-/* Fondo cálido ambiente bar */
-.fondo-bar-cálido {
-    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
+/* Fondo crema suave del área central */
+.fondo-crema-index {
+    background-color: #f6f1df;
     min-height: 100vh;
 }
 
-/* BARRA DE BÚSQUEDA MOVIDA A LA DERECHA Y LARGA */
+/* Barra de navegación superior */
+.barra-superior-optibar {
+    z-index: 1050;
+}
+
+.titulo-marca-izq {
+    font-size: 1.45rem;
+    letter-spacing: -0.5px;
+}
+
+/* Barra de búsqueda */
 .caja-busqueda-navbar {
-    width: 55%;
-    margin-left: 3rem; /* Desplazamiento hacia la derecha */
+    width: 48%;
 }
 
 .caja-busqueda-navbar input {
     font-family: Arial, sans-serif;
-    font-weight: bold !important; /* Texto interno en negrita */
+    font-weight: bold !important;
     border-radius: 6px !important;
 }
 
-/* Estilos para que el texto del placeholder también sea negrita en navegadores compatibles */
 .caja-busqueda-navbar input::placeholder {
     font-weight: bold !important;
     color: #495057;
@@ -36,7 +44,7 @@ body {
     white-space: nowrap;
 }
 
-/* Estilos para la marca y eslogan en la esquina superior derecha */
+/* Marca y eslogan en la esquina superior derecha */
 .marca-superior-derecha {
     line-height: 1.1;
     white-space: nowrap;
@@ -56,11 +64,110 @@ body {
     letter-spacing: 0.5px;
 }
 
+/* Zona principal y contenedor del menú lateral por hover */
+.zona-principal-index {
+    overflow-x: hidden;
+}
+
+.panel-hover-contenedor {
+    position: relative;
+    display: inline-block;
+    z-index: 1040;
+}
+
+/* Botón de las tres líneas en la parte superior izquierda */
+.btn-lineas-menu {
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 6px;
+    margin: 12px 0 0 14px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 34px;
+    height: 28px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-lineas-menu span {
+    display: block;
+    width: 100%;
+    height: 3.5px;
+    background-color: #212529;
+    border-radius: 2px;
+}
+
+.panel-hover-contenedor:hover .btn-lineas-menu {
+    background-color: rgba(33, 37, 41, 0.08);
+}
+
+/* Panel lateral izquierdo desplegable al pasar el cursor */
+.panel-lateral-izquierdo {
+    position: fixed;
+    top: 52px; /* Ajusta si cambias el alto de la barra superior */
+    left: 0;
+    width: 245px;
+    height: calc(100vh - 52px);
+    background-color: #212529;
+    color: #f8f9fa;
+    border-right: 3px solid #d4a373;
+    box-shadow: 4px 0 16px rgba(0, 0, 0, 0.25);
+    transform: translateX(-100%);
+    transition: transform 0.28s ease;
+    z-index: 1035;
+    padding-top: 1rem;
+    overflow-y: auto;
+}
+
+/* Se muestra al pasar el cursor sobre el botón/contenedor o sobre el mismo panel */
+.panel-hover-contenedor:hover .panel-lateral-izquierdo,
+.panel-lateral-izquierdo:hover {
+    transform: translateX(0);
+}
+
+.panel-lateral-encabezado {
+    padding: 0.5rem 1.25rem 0.85rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    margin-bottom: 0.4rem;
+}
+
+.panel-lateral-titulo {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #d4a373;
+}
+
+.panel-lateral-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.panel-lateral-enlace {
+    display: block;
+    padding: 0.75rem 1.25rem;
+    color: #f8f9fa;
+    text-decoration: none;
+    font-size: 0.92rem;
+    transition: background-color 0.2s ease, padding-left 0.2s ease, color 0.2s ease;
+}
+
+.panel-lateral-enlace:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #d4a373;
+    padding-left: 1.55rem;
+}
+
 /* FOOTER ESTÁNDAR */
 .footer-conocenos {
     background-color: #212529 !important;
     color: #f8f9fa !important;
     border-top: 3px solid #d4a373;
+    z-index: 1045;
 }
 
 .footer-conocenos h3 {
@@ -75,4 +182,11 @@ body {
 .footer-conocenos p {
     font-size: 0.65rem;
     line-height: 1.3;
+}
+
+/* Ajuste responsivo */
+@media (max-width: 991.98px) {
+    .caja-busqueda-navbar {
+        width: 45%;
+    }
 }
