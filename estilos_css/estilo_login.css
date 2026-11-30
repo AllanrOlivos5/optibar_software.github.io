@@ -93,14 +93,14 @@ body.fondo-crema-login {
     border-radius: 2px;
 }
 
-/* Tarjeta del login con borde más grueso y oscuro */
+/* Tarjeta del login lisa y sin sombra */
 .caja-formulario-login {
     max-width: 500px;
     background-color: #eceef0;
     border: 2.5px solid #5c636a;
     border-radius: 12px;
     padding: 1.65rem 1.85rem;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+    box-shadow: none;
     font-family: 'Arial Black', Gadget, sans-serif;
 }
 
@@ -133,6 +133,7 @@ body.fondo-crema-login {
     border: 2.5px solid #343a40 !important;
     border-radius: 6px !important;
     padding: 0.52rem 0.72rem;
+    box-shadow: none !important;
 }
 
 .campo-input-login:focus {
@@ -162,6 +163,7 @@ body.fondo-crema-login {
     border: 1px solid #212529;
     border-radius: 6px;
     padding: 0.5rem 1.45rem;
+    box-shadow: none;
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
