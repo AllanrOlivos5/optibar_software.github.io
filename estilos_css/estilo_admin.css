@@ -205,13 +205,14 @@ body.cuerpo-admin {
     color: #4b525a;
 }
 
-/* A. Tarjetas de indicadores */
+/* A. Tarjetas de indicadores y espacios reservados en blanco */
 .tarjeta-indicador {
     background-color: #eceef0;
     border: 2.5px solid #5c636a;
     border-radius: 10px;
     padding: 1rem 1.15rem;
     height: 100%;
+    min-height: 120px;
 }
 
 .tarjeta-alerta-baja {
@@ -230,9 +231,17 @@ body.cuerpo-admin {
     margin-bottom: 0.25rem;
 }
 
+.espacio-dato-indicador {
+    min-height: 1.9rem;
+}
+
 .detalle-indicador {
     font-size: 0.68rem;
     color: #4b525a;
+}
+
+.espacio-detalle-indicador {
+    min-height: 1rem;
 }
 
 /* Tarjetas de sección (B, C, D) */
@@ -276,9 +285,17 @@ body.cuerpo-admin {
     color: #111111;
 }
 
+.espacio-dato-ventas {
+    min-height: 1.6rem;
+}
+
 .resumen-ventas-sub {
     font-size: 0.74rem;
     color: #4b525a;
+}
+
+.espacio-sub-ventas {
+    min-height: 1.1rem;
 }
 
 .contenedor-grafica {
@@ -288,7 +305,11 @@ body.cuerpo-admin {
     padding: 0.6rem;
 }
 
-/* C. Tabla de actividad reciente */
+.espacio-grafica-vacia {
+    min-height: 220px;
+}
+
+/* C. Tabla de actividad reciente y filas en blanco */
 .tabla-actividad th {
     font-size: 0.74rem;
     color: #111111;
@@ -303,30 +324,19 @@ body.cuerpo-admin {
     padding-bottom: 0.6rem;
 }
 
-.badge-estado {
-    display: inline-block;
-    padding: 0.2rem 0.55rem;
-    border-radius: 5px;
-    font-size: 0.66rem;
+.fila-vacia-actividad td {
+    height: 42px;
 }
 
-.estado-ok {
-    background-color: #d4edda;
-    color: #155724;
-    border: 1px solid #8fd19e;
-}
-
-.estado-info {
-    background-color: #f8e5c8;
-    color: #6b3e07;
-    border: 1px solid #d4a373;
-}
-
-/* D. Alertas importantes */
+/* D. Alertas importantes y recuadros en blanco */
 .alerta-item {
     border-radius: 8px;
     padding: 0.75rem 0.9rem;
     border: 2px solid #5c636a;
+}
+
+.espacio-alerta-vacia {
+    min-height: 68px;
 }
 
 .alerta-critica {
@@ -342,22 +352,6 @@ body.cuerpo-admin {
 .alerta-reserva {
     background-color: #dfe3e7;
     border-color: #343a40;
-}
-
-.alerta-titulo {
-    font-size: 0.78rem;
-    color: #111111;
-    margin-bottom: 0.2rem;
-}
-
-.alerta-texto {
-    font-size: 0.7rem;
-    color: #212529;
-}
-
-.nota-simulada {
-    font-size: 0.68rem;
-    color: #4b525a;
 }
 
 /* Footer */

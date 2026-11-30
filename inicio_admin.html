@@ -8,7 +8,7 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del panel administrador -->
-    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=4">
+    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=5">
 </head>
 <body class="cuerpo-admin d-flex flex-column min-vh-100">
 
@@ -160,7 +160,7 @@
             </div>
         </aside>
 
-        <!-- ÁREA DE TRABAJO PRINCIPAL (DASHBOARD) -->
+        <!-- ÁREA DE TRABAJO PRINCIPAL (DASHBOARD CON ESPACIOS EN BLANCO PARA DATOS FUTUROS) -->
         <main class="area-trabajo-admin flex-grow-1 p-3 p-md-4">
 
             <!-- TÍTULO SÚPER GRANDE ARRIBA DE "LA OFICINA BAR" -->
@@ -183,7 +183,7 @@
                 </p>
             </div>
 
-            <!-- A. INDICADORES GENERALES (4 TARJETAS SUPERIORES) -->
+            <!-- A. INDICADORES GENERALES (4 TARJETAS CON ESPACIO EN BLANCO) -->
             <section class="mb-4" aria-label="Indicadores generales">
                 <div class="row g-3">
                     <div class="col-12 col-sm-6 col-xl-3">
@@ -191,8 +191,8 @@
                             <div class="mb-2">
                                 <span class="etiqueta-indicador">Pedidos de hoy</span>
                             </div>
-                            <div class="valor-indicador">28</div>
-                            <div class="detalle-indicador">Pedidos realizados durante el día</div>
+                            <div class="valor-indicador espacio-dato-indicador" id="datoPedidosHoy"></div>
+                            <div class="detalle-indicador espacio-detalle-indicador" id="detallePedidosHoy"></div>
                         </div>
                     </div>
 
@@ -201,8 +201,8 @@
                             <div class="mb-2">
                                 <span class="etiqueta-indicador">Personal registrado</span>
                             </div>
-                            <div class="valor-indicador">12</div>
-                            <div class="detalle-indicador">Empleados y conductores activos</div>
+                            <div class="valor-indicador espacio-dato-indicador" id="datoPersonalRegistrado"></div>
+                            <div class="detalle-indicador espacio-detalle-indicador" id="detallePersonalRegistrado"></div>
                         </div>
                     </div>
 
@@ -211,8 +211,8 @@
                             <div class="mb-2">
                                 <span class="etiqueta-indicador">Mesas ocupadas</span>
                             </div>
-                            <div class="valor-indicador">8 / 15</div>
-                            <div class="detalle-indicador">8 ocupadas · 7 disponibles</div>
+                            <div class="valor-indicador espacio-dato-indicador" id="datoMesasOcupadas"></div>
+                            <div class="detalle-indicador espacio-detalle-indicador" id="detalleMesasOcupadas"></div>
                         </div>
                     </div>
 
@@ -221,14 +221,14 @@
                             <div class="mb-2">
                                 <span class="etiqueta-indicador">Existencias bajas</span>
                             </div>
-                            <div class="valor-indicador">5</div>
-                            <div class="detalle-indicador">Productos próximos a agotarse</div>
+                            <div class="valor-indicador espacio-dato-indicador" id="datoExistenciasBajas"></div>
+                            <div class="detalle-indicador espacio-detalle-indicador" id="detalleExistenciasBajas"></div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- B. ESTADÍSTICAS Y VENTAS -->
+            <!-- B. ESTADÍSTICAS Y VENTAS (CON ESPACIOS EN BLANCO) -->
             <section class="tarjeta-seccion mb-4" aria-label="Estadísticas y ventas">
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
                     <div>
@@ -244,18 +244,16 @@
                 </div>
 
                 <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-3">
-                    <div class="resumen-ventas-valor" id="totalVentasPeriodo">$1.840.000 COP</div>
-                    <div class="resumen-ventas-sub" id="etiquetaVentasPeriodo">Ventas acumuladas hoy (28 pedidos)</div>
+                    <div class="resumen-ventas-valor espacio-dato-ventas" id="totalVentasPeriodo"></div>
+                    <div class="resumen-ventas-sub espacio-sub-ventas" id="etiquetaVentasPeriodo"></div>
                 </div>
 
-                <div class="contenedor-grafica">
-                    <svg id="graficaVentasSvg" viewBox="0 0 640 210" class="w-100" role="img" aria-label="Gráfica de ventas">
-                        <!-- Barras rectas generadas dinámicamente por script -->
-                    </svg>
+                <div class="contenedor-grafica espacio-grafica-vacia" id="contenedorGraficaVentas">
+                    <!-- Espacio reservado para la gráfica de ventas -->
                 </div>
             </section>
 
-            <!-- FILA INFERIOR: C. ACTIVIDAD RECIENTE Y D. ALERTAS IMPORTANTES -->
+            <!-- FILA INFERIOR: C. ACTIVIDAD RECIENTE Y D. ALERTAS IMPORTANTES (CON ESPACIOS EN BLANCO) -->
             <div class="row g-4">
 
                 <!-- C. ACTIVIDAD RECIENTE -->
@@ -276,30 +274,30 @@
                                         <th>Estado</th>
                                     </tr>
                                 </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Pedido</td>
-                                        <td>Nuevo pedido registrado · Pedido #028 (Mesa 4)</td>
-                                        <td>15:32</td>
-                                        <td><span class="badge-estado estado-ok">Registrado</span></td>
+                                <tbody id="tablaActividadCuerpo">
+                                    <tr class="fila-vacia-actividad">
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
                                     </tr>
-                                    <tr>
-                                        <td>Usuario</td>
-                                        <td>Nuevo usuario / empleado registrado en el sistema</td>
-                                        <td>14:50</td>
-                                        <td><span class="badge-estado estado-info">Nuevo</span></td>
+                                    <tr class="fila-vacia-actividad">
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
                                     </tr>
-                                    <tr>
-                                        <td>Producto</td>
-                                        <td>Modificación de precio y stock · Ron Añejo 750ml</td>
-                                        <td>14:15</td>
-                                        <td><span class="badge-estado estado-ok">Actualizado</span></td>
+                                    <tr class="fila-vacia-actividad">
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
                                     </tr>
-                                    <tr>
-                                        <td>Transacción</td>
-                                        <td>Cierre de cuenta y pago registrado · Mesa 2 ($145.000)</td>
-                                        <td>13:40</td>
-                                        <td><span class="badge-estado estado-ok">Completado</span></td>
+                                    <tr class="fila-vacia-actividad">
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
+                                        <td></td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -315,30 +313,15 @@
                             <p class="descripcion-seccion mb-0">Situaciones que requieren atención del administrador</p>
                         </div>
 
-                        <div class="lista-alertas d-flex flex-column gap-3">
-                            <div class="alerta-item alerta-critica">
-                                <div class="alerta-titulo">Producto agotado: Cerveza Artesanal Rubia</div>
-                                <p class="alerta-texto mb-0">Stock en 0 unidades. Reponer inventario antes del turno nocturno.</p>
-                            </div>
-
-                            <div class="alerta-item alerta-advertencia">
-                                <div class="alerta-titulo">Próximos a agotarse (4 productos)</div>
-                                <p class="alerta-texto mb-0">Aguardiente, Whisky Estándar, Hielo en bolsa y Limones por debajo del mínimo.</p>
-                            </div>
-
-                            <div class="alerta-item alerta-reserva">
-                                <div class="alerta-titulo">3 reservas pendientes por confirmar</div>
-                                <p class="alerta-texto mb-0">Solicitudes de mesa para hoy entre las 19:00 y las 21:30.</p>
-                            </div>
+                        <div class="lista-alertas d-flex flex-column gap-3" id="listaAlertasAdmin">
+                            <div class="alerta-item alerta-critica espacio-alerta-vacia"></div>
+                            <div class="alerta-item alerta-advertencia espacio-alerta-vacia"></div>
+                            <div class="alerta-item alerta-reserva espacio-alerta-vacia"></div>
                         </div>
                     </section>
                 </div>
 
             </div>
-
-            <p class="nota-simulada mt-3 mb-0">
-                Vista inicial del dashboard administrativo con datos de demostración para LA OFICINA BAR · OPTIBAR.
-            </p>
         </main>
     </div>
 
@@ -349,85 +332,5 @@
 
     <!-- Bootstrap Bundle local (necesario para los menús desplegables .collapse) -->
     <script src="estilos_css/bootstrap.bundle.min.js"></script>
-    <script>
-        // Toggle menú lateral en móviles
-        const btnToggle = document.getElementById('btnToggleSidebar');
-        const sidebarAdmin = document.getElementById('sidebarAdmin');
-        if (btnToggle && sidebarAdmin) {
-            btnToggle.addEventListener('click', function () {
-                sidebarAdmin.classList.toggle('abierto');
-            });
-        }
-
-        // Gráfica de ventas con barras rectas por Día / Semana / Mes
-        const datosVentas = {
-            dia: {
-                total: '$1.840.000 COP',
-                subtitulo: 'Ventas acumuladas hoy (28 pedidos)',
-                etiquetas: ['10h', '12h', '14h', '16h', '18h', '20h', '22h'],
-                valores: [120, 260, 340, 290, 410, 520, 380]
-            },
-            semana: {
-                total: '$11.450.000 COP',
-                subtitulo: 'Ventas acumuladas esta semana',
-                etiquetas: ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'],
-                valores: [980, 1120, 1290, 1480, 2150, 2640, 1790]
-            },
-            mes: {
-                total: '$43.900.000 COP',
-                subtitulo: 'Ventas acumuladas este mes',
-                etiquetas: ['Sem 1', 'Sem 2', 'Sem 3', 'Sem 4'],
-                valores: [9400, 10800, 11600, 12100]
-            }
-        };
-
-        const svgGrafica = document.getElementById('graficaVentasSvg');
-        const totalVentasEl = document.getElementById('totalVentasPeriodo');
-        const etiquetaVentasEl = document.getElementById('etiquetaVentasPeriodo');
-        const botonesPeriodo = document.querySelectorAll('.btn-periodo');
-
-        function renderizarGrafica(periodo) {
-            const info = datosVentas[periodo] || datosVentas.dia;
-            totalVentasEl.textContent = info.total;
-            etiquetaVentasEl.textContent = info.subtitulo;
-
-            const maxVal = Math.max(...info.valores);
-            const anchoTotal = 640;
-            const altoBase = 165;
-            const maxAlturaBarra = 125;
-            const n = info.valores.length;
-            const espacioX = anchoTotal / n;
-            const anchoBarra = Math.min(54, espacioX * 0.48);
-
-            let contenidoSvg = `
-                <line x1="20" y1="${altoBase}" x2="${anchoTotal - 20}" y2="${altoBase}" stroke="#5c636a" stroke-width="2" />
-            `;
-
-            info.valores.forEach((val, idx) => {
-                const altura = Math.max(12, Math.round((val / maxVal) * maxAlturaBarra));
-                const x = Math.round(idx * espacioX + (espacioX - anchoBarra) / 2);
-                const y = altoBase - altura;
-                const etiqueta = info.etiquetas[idx];
-
-                contenidoSvg += `
-                    <rect x="${x}" y="${y}" width="${anchoBarra}" height="${altura}" fill="#212529" />
-                    <text x="${x + anchoBarra / 2}" y="${y - 7}" text-anchor="middle" fill="#1f2328" font-family="Arial Black, sans-serif" font-size="11">${val}k</text>
-                    <text x="${x + anchoBarra / 2}" y="${altoBase + 20}" text-anchor="middle" fill="#343a40" font-family="Arial Black, sans-serif" font-size="12">${etiqueta}</text>
-                `;
-            });
-
-            svgGrafica.innerHTML = contenidoSvg;
-        }
-
-        botonesPeriodo.forEach((btn) => {
-            btn.addEventListener('click', function () {
-                botonesPeriodo.forEach((b) => b.classList.remove('activo'));
-                this.classList.add('activo');
-                renderizarGrafica(this.dataset.periodo);
-            });
-        });
-
-        renderizarGrafica('dia');
-    </script>
 </body>
 </html>
