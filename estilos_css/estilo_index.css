@@ -106,10 +106,10 @@ body {
 /* Panel lateral izquierdo desplegable al pasar el cursor */
 .panel-lateral-izquierdo {
     position: fixed;
-    top: 52px; /* Ajusta si cambias el alto de la barra superior */
+    top: 56px;
     left: 0;
     width: 245px;
-    height: calc(100vh - 52px);
+    height: calc(100vh - 56px);
     background-color: #212529;
     color: #f8f9fa;
     border-right: 3px solid #d4a373;
