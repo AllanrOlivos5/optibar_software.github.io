@@ -3,104 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OptiBar - Administrador</title>
+    <title>OptiBar - Panel Administrador</title>
 
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
-    <!-- Hoja de estilos del administrador -->
+    <!-- Hoja de estilos exclusiva del panel administrador -->
     <link rel="stylesheet" href="estilos_css/estilo_admin.css">
 </head>
-<body class="fondo-bar-calido d-flex flex-column min-vh-100">
+<body class="fondo-crema-admin d-flex flex-column min-vh-100">
 
-    <!-- BARRA SUPERIOR -->
-    <nav class="navbar navbar-dark bg-dark py-2 border-bottom border-secondary">
-        <div class="container-fluid d-flex align-items-center justify-content-between gap-2">
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <nav class="navbar navbar-dark bg-dark py-2 px-3 barra-superior-admin">
+        <div class="container-fluid d-flex align-items-center justify-content-between p-0">
+            <a class="navbar-brand titulo-optibar-admin text-white m-0 p-0" href="index.html">OPTIBAR</a>
 
-            <!-- MARCA IZQUIERDA -->
-            <a class="navbar-brand fw-bold fs-3 text-white m-0" href="index.html">OPTIBAR</a>
-
-            <!-- RECUADRO DERECHO: ADMINISTRADOR + ÍCONO -->
             <div class="d-flex align-items-center gap-2">
-                <div class="caja-badge-admin d-flex align-items-center gap-2 px-3 py-1">
-                    <span class="fw-bold small text-dark">Administrador.</span>
-                    <span class="icono-perfil-mini" aria-hidden="true"></span>
-                </div>
-                <a href="login_usuarios.html" class="btn btn-outline-light btn-sm fw-bold">Salir</a>
+                <span class="badge-rol-admin d-inline-flex align-items-center gap-2">
+                    <span>Administrador.</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+                        <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+                    </svg>
+                </span>
+                <a href="login_usuarios.html" class="btn btn-sm btn-salir-admin">Salir</a>
             </div>
-
         </div>
     </nav>
 
-    <!-- CONTENEDOR PRINCIPAL -->
-    <div class="container-fluid flex-grow-1 d-flex flex-column">
-        <div class="row flex-grow-1 g-0">
+    <!-- CUERPO PRINCIPAL CON PANEL LATERAL FIJO (SIN ICONO DE LÍNEAS) -->
+    <div class="contenedor-admin-principal flex-grow-1 d-flex">
 
-            <!-- COLUMNA IZQUIERDA: ÍCONO MENÚ + BOTONES DE MÓDULOS -->
-            <aside class="col-lg-3 col-xl-2 barra-lateral-admin p-3">
-                <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom border-secondary">
-                    <button type="button" class="btn btn-dark btn-sm fw-bold px-2 py-1" aria-label="Menú">
-                        &#9776;
-                    </button>
-                    <span class="small fw-bold text-uppercase text-dark">Panel</span>
+        <!-- PANEL LATERAL IZQUIERDO FIJO -->
+        <aside class="panel-lateral-fijo-admin">
+            <div class="encabezado-panel-admin">
+                <span class="titulo-panel-admin">PANEL</span>
+            </div>
+
+            <nav class="lista-botones-admin d-flex flex-column gap-2">
+                <a href="#menu-productos" class="btn-opcion-admin">Menu y Productos</a>
+                <a href="#empleados-accesos" class="btn-opcion-admin">Empleados y Accesos</a>
+                <a href="#metricas-autoridad" class="btn-opcion-admin">Métricas y Autoridad</a>
+            </nav>
+        </aside>
+
+        <!-- ÁREA DERECHA DE CONTENIDO -->
+        <main class="area-contenido-admin flex-grow-1 p-4">
+            <div class="row g-4 align-items-start">
+
+                <!-- TARJETA CENTRAL: LA OFICINA BAR -->
+                <div class="col-12 col-lg-8">
+                    <div class="tarjeta-marca-bar d-flex flex-column align-items-center justify-content-center text-center">
+                        <h1 class="titulo-la-oficina m-0">La Oficina</h1>
+                        <h3 class="subtitulo-bar m-0 mt-1">BAR</h3>
+                    </div>
                 </div>
 
-                <div class="d-flex flex-column gap-2">
-                    <button type="button" class="btn boton-modulo-admin text-start fw-bold py-2 px-3">
-                        Menu y Productos
-                    </button>
-                    <button type="button" class="btn boton-modulo-admin text-start fw-bold py-2 px-3">
-                        Empleados y Accesos
-                    </button>
-                    <button type="button" class="btn boton-modulo-admin text-start fw-bold py-2 px-3">
-                        Métricas y Autoridad
-                    </button>
-                </div>
-            </aside>
+                <!-- TARJETA DERECHA: PERFIL DEL ADMINISTRADOR -->
+                <div class="col-12 col-lg-4">
+                    <div class="tarjeta-perfil-admin d-flex flex-column align-items-center">
+                        <div class="avatar-perfil-admin mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" fill="#f6f1df" viewBox="0 0 16 16">
+                                <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4"/>
+                            </svg>
+                        </div>
 
-            <!-- ZONA CENTRAL + TARJETA DERECHA DE PERFIL -->
-            <main class="col-lg-9 col-xl-10 p-3 p-md-4">
-                <div class="row g-4 h-100 align-items-start">
-
-                    <!-- RECUADRO CENTRAL: LA OFICINA BAR -->
-                    <div class="col-md-8">
-                        <div class="recuadro-la-oficina d-flex flex-column align-items-center justify-content-center text-center p-4">
-                            <h1 class="fw-bold text-dark mb-1 titulo-la-oficina">La Oficina</h1>
-                            <h2 class="fw-bold text-dark mb-0 subtitulo-bar">BAR</h2>
+                        <div class="caja-datos-admin w-100">
+                            <p class="mb-2">Nobre:</p>
+                            <p class="mb-2">cargo:</p>
+                            <p class="mb-0">telefono</p>
                         </div>
                     </div>
-
-                    <!-- COLUMNA DERECHA: TARJETA DE PERFIL -->
-                    <div class="col-md-4">
-                        <div class="tarjeta-perfil-admin p-3 shadow-sm">
-                            <div class="d-flex justify-content-center my-3">
-                                <div class="avatar-silueta-admin" aria-hidden="true"></div>
-                            </div>
-
-                            <div class="caja-datos-admin p-3">
-                                <p class="mb-2 fw-bold small text-dark">Nobre:</p>
-                                <p class="mb-2 fw-bold small text-dark">cargo:</p>
-                                <p class="mb-0 fw-bold small text-dark">telefono</p>
-                            </div>
-                        </div>
-                    </div>
-
                 </div>
-            </main>
 
-        </div>
+            </div>
+        </main>
+
     </div>
 
-    <!-- SECCIÓN CONÓCENOS (FOOTER) -->
+    <!-- FOOTER CONÓCENOS -->
     <footer class="footer-conocenos py-3 mt-auto">
         <div class="container text-center text-md-start">
             <div class="row align-items-center">
                 <div class="col-md-4 mb-2 mb-md-0">
                     <h3 class="fw-bold text-uppercase mb-1">CONÓCENOS</h3>
-                    <p class="text-muted mb-0">OptiBar - Sistema de gestión para el bar La Oficina.</p>
                 </div>
                 <div class="col-md-4 mb-2 mb-md-0">
                     <h6 class="fw-bold text-uppercase mb-1">CONTACTO</h6>
-                    <p class="mb-0">Teléfono:</p>
+                    <p class="mb-0">Teléfono:67</p>
                     <p class="mb-0">Dirección:</p>
                 </div>
                 <div class="col-md-4">

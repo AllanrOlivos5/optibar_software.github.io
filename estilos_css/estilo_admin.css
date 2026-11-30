@@ -1,176 +1,146 @@
-/* Tipografía Arial Black general */
+/* Tipografía general */
 body {
     font-family: 'Arial Black', Gadget, sans-serif;
 }
 
-.texto-arial-black {
-    font-family: 'Arial Black', Gadget, sans-serif;
-}
-
-/* Fondo cálido ambiente bar */
-.fondo-bar-calido {
-    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%);
+/* Fondo crema suave */
+.fondo-crema-admin {
+    background-color: #f6f1df;
     min-height: 100vh;
 }
 
-/* Badge superior derecho: Administrador. + ícono */
-.caja-badge-admin {
-    background-color: #f4ebd0;
-    border: 2px solid #d4a373;
+/* Barra superior */
+.barra-superior-admin {
+    background-color: #212529 !important;
+    border-bottom: 2px solid #343a40;
+}
+
+.titulo-optibar-admin {
+    font-size: 1.45rem;
+    letter-spacing: -0.5px;
+}
+
+.badge-rol-admin {
+    background-color: #f5deb3;
+    color: #212529;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 6px 12px;
     border-radius: 6px;
 }
 
-.icono-perfil-mini {
-    position: relative;
-    display: inline-block;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
+.btn-salir-admin {
     background-color: #212529;
-    overflow: hidden;
-    flex-shrink: 0;
+    color: #ffffff;
+    border: 1px solid #adb5bd;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 6px;
 }
 
-.icono-perfil-mini::before {
-    content: "";
-    position: absolute;
-    top: 3px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background-color: #f4ebd0;
+.btn-salir-admin:hover {
+    background-color: #343a40;
+    color: #ffffff;
 }
 
-.icono-perfil-mini::after {
-    content: "";
-    position: absolute;
-    bottom: -3px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 12px;
-    height: 8px;
-    border-radius: 50% 50% 0 0;
-    background-color: #f4ebd0;
+/* Panel lateral izquierdo SIEMPRE FIJO y sin botón de líneas */
+.panel-lateral-fijo-admin {
+    width: 225px;
+    min-width: 225px;
+    background-color: #e2e6ea;
+    border-right: 2px solid #c5b393;
+    padding: 1rem 0.85rem;
 }
 
-/* Barra lateral izquierda */
-.barra-lateral-admin {
-    background-color: #e9ecef;
-    border-right: 3px solid #d4a373;
+.encabezado-panel-admin {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+    padding: 0 0.25rem;
 }
 
-/* Botones de módulos en la barra lateral */
-.boton-modulo-admin {
+.titulo-panel-admin {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #212529;
+    letter-spacing: 0.5px;
+}
+
+.btn-opcion-admin {
+    display: block;
+    width: 100%;
     background-color: #ffffff;
     color: #212529;
-    border: 2px solid #212529;
+    border: 1.5px solid #495057;
     border-radius: 6px;
-    font-size: 0.85rem;
-    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.75rem;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.boton-modulo-admin:hover,
-.boton-modulo-admin:focus {
-    background-color: #212529;
-    color: #f4ebd0;
-    border-color: #d4a373;
+.btn-opcion-admin:hover {
+    background-color: #f8f9fa;
+    color: #000000;
+    transform: translateY(-1px);
 }
 
-/* Recuadro central: La Oficina BAR */
-.recuadro-la-oficina {
-    min-height: 290px;
-    background-color: #ced4da;
-    border: 2px solid #212529;
+/* Tarjeta central La Oficina BAR */
+.tarjeta-marca-bar {
+    background-color: #cfd5dc;
+    border: 1.5px solid #495057;
     border-radius: 8px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    min-height: 290px;
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
 }
 
 .titulo-la-oficina {
-    font-size: clamp(2rem, 4vw, 3.2rem);
-    letter-spacing: -0.5px;
-    line-height: 1.1;
+    font-size: 3.1rem;
+    color: #2b2f33;
+    letter-spacing: -1px;
 }
 
 .subtitulo-bar {
-    font-size: clamp(1.4rem, 2.5vw, 2rem);
-    letter-spacing: 2px;
+    font-size: 1.75rem;
+    color: #2b2f33;
 }
 
-/* Columna derecha: Tarjeta de perfil */
+/* Tarjeta derecha de perfil */
 .tarjeta-perfil-admin {
-    background-color: #ced4da;
-    border: 2px solid #212529;
+    background-color: #cfd5dc;
+    border: 1.5px solid #495057;
     border-radius: 8px;
+    padding: 1.35rem 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
 }
 
-.avatar-silueta-admin {
-    position: relative;
-    width: 92px;
-    height: 92px;
+.avatar-perfil-admin {
+    width: 76px;
+    height: 76px;
     border-radius: 50%;
     background-color: #212529;
-    overflow: hidden;
     border: 3px solid #d4a373;
-}
-
-.avatar-silueta-admin::before {
-    content: "";
-    position: absolute;
-    top: 15px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 30px;
-    height: 30px;
-    border-radius: 50%;
-    background-color: #f4ebd0;
-}
-
-.avatar-silueta-admin::after {
-    content: "";
-    position: absolute;
-    bottom: -14px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 62px;
-    height: 40px;
-    border-radius: 50% 50% 0 0;
-    background-color: #f4ebd0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .caja-datos-admin {
     background-color: #ffffff;
-    border: 2px solid #212529;
-    border-radius: 6px;
+    border: 1.5px solid #495057;
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
     min-height: 155px;
+    font-size: 0.75rem;
+    color: #212529;
 }
 
-/* Marca y eslogan en la esquina superior derecha del Navbar */
-.marca-superior-derecha {
-    line-height: 1.1;
-    white-space: nowrap;
-}
-
-.titulo-optibar-header {
-    font-size: 1.2rem;
-    letter-spacing: -0.5px;
-    color: #ffffff;
-    margin: 0;
-}
-
-.eslogan-optibar-header {
-    font-size: 0.55rem;
-    color: #d4a373;
-    margin: 0;
-    letter-spacing: 0.5px;
-}
-
-.nav-link {
-    white-space: nowrap;
-}
-
-/* FOOTER ESTÁNDAR */
+/* Footer estándar */
 .footer-conocenos {
     background-color: #212529 !important;
     color: #f8f9fa !important;
@@ -191,9 +161,16 @@ body {
     line-height: 1.3;
 }
 
-@media (max-width: 991.98px) {
-    .barra-lateral-admin {
+/* Ajuste responsivo para pantallas pequeñas */
+@media (max-width: 767.98px) {
+    .contenedor-admin-principal {
+        flex-direction: column;
+    }
+
+    .panel-lateral-fijo-admin {
+        width: 100%;
+        min-width: 100%;
         border-right: none;
-        border-bottom: 3px solid #d4a373;
+        border-bottom: 2px solid #c5b393;
     }
 }
