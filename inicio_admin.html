@@ -3,103 +3,419 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OptiBar - Panel Administrador</title>
+    <title>OptiBar - Panel de Administración</title>
 
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del panel administrador -->
-    <link rel="stylesheet" href="estilos_css/estilo_admin.css">
+    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=1">
 </head>
-<body class="fondo-crema-admin d-flex flex-column min-vh-100">
+<body class="cuerpo-admin d-flex flex-column min-vh-100">
 
-    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
-    <nav class="navbar navbar-dark bg-dark py-2 px-3 barra-superior-admin">
-        <div class="container-fluid d-flex align-items-center justify-content-between p-0">
-            <a class="navbar-brand titulo-optibar-admin text-white m-0 p-0" href="index.html">OPTIBAR</a>
-
-            <div class="d-flex align-items-center gap-2">
-                <span class="badge-rol-admin d-inline-flex align-items-center gap-2">
-                    <span>Administrador.</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                        <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
-                        <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
-                    </svg>
-                </span>
-                <a href="login_usuarios.html" class="btn btn-sm btn-salir-admin">Salir</a>
-            </div>
+    <!-- BARRA SUPERIOR -->
+    <header class="barra-superior-admin bg-dark text-white px-3 py-2 d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center gap-3">
+            <button type="button" id="btnToggleSidebar" class="btn-menu-movil d-lg-none" aria-label="Abrir menú">
+                ☰
+            </button>
+            <a href="inicio_admin.html" class="marca-barra-admin text-white text-decoration-none">
+                OPTIBAR <span class="submarca-barra">· LA OFICINA BAR</span>
+            </a>
         </div>
-    </nav>
 
-    <!-- CUERPO PRINCIPAL CON PANEL LATERAL FIJO (SIN ICONO DE LÍNEAS) -->
-    <div class="contenedor-admin-principal flex-grow-1 d-flex">
+        <div class="d-flex align-items-center gap-2">
+            <span class="insignia-rol-admin">Administrador</span>
+            <a href="login_usuarios.html" class="btn-salir-admin text-decoration-none" title="Cerrar sesión">Salir ↪</a>
+        </div>
+    </header>
 
-        <!-- PANEL LATERAL IZQUIERDO FIJO -->
-        <aside class="panel-lateral-fijo-admin">
-            <div class="encabezado-panel-admin">
-                <span class="titulo-panel-admin">PANEL</span>
+    <!-- CONTENEDOR PRINCIPAL: MENÚ LATERAL + ÁREA DE TRABAJO -->
+    <div class="contenedor-panel-admin d-flex flex-grow-1">
+
+        <!-- MENÚ LATERAL DESPLEGABLE -->
+        <aside id="sidebarAdmin" class="sidebar-admin">
+            <div class="sidebar-encabezado">
+                <span class="titulo-sidebar-superior">PANEL ADMINISTRATIVO</span>
             </div>
 
-            <nav class="lista-botones-admin d-flex flex-column gap-2">
-                <a href="#menu-productos" class="btn-opcion-admin">Menu y Productos</a>
-                <a href="#empleados-accesos" class="btn-opcion-admin">Empleados y Accesos</a>
-                <a href="#metricas-autoridad" class="btn-opcion-admin">Métricas y Autoridad</a>
-            </nav>
+            <!-- INICIO (ACTIVO) -->
+            <div class="px-2 pt-2 pb-1">
+                <button type="button" class="item-inicio-activo w-100 d-flex align-items-center justify-content-between" data-seccion="inicio">
+                    <span>▦ Inicio</span>
+                    <span class="etiqueta-activo">Activo</span>
+                </button>
+            </div>
+
+            <!-- CATEGORÍA 1: GESTIÓN DEL BAR -->
+            <div class="categoria-sidebar">GESTIÓN DEL BAR</div>
+
+            <!-- 1. Usuarios y roles -->
+            <div class="grupo-desplegable">
+                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuUsuarios" aria-expanded="false" aria-controls="menuUsuarios">
+                    <span>👥 Usuarios y roles</span>
+                    <span class="flecha-desplegable">⌄</span>
+                </button>
+                <div class="collapse" id="menuUsuarios">
+                    <ul class="lista-subopciones">
+                        <li><a href="#modulo-consultar-usuarios" class="subopcion-link">Consultar usuarios</a></li>
+                        <li><a href="#modulo-registrar-usuario" class="subopcion-link">Registrar usuario</a></li>
+                        <li><a href="#modulo-roles-permisos" class="subopcion-link">Administrar roles y permisos</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 2. Empleados y conductores -->
+            <div class="grupo-desplegable">
+                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPersonal" aria-expanded="false" aria-controls="menuPersonal">
+                    <span>🪪 Empleados y conductores</span>
+                    <span class="flecha-desplegable">⌄</span>
+                </button>
+                <div class="collapse" id="menuPersonal">
+                    <ul class="lista-subopciones">
+                        <li><a href="#modulo-consultar-personal" class="subopcion-link">Consultar personal</a></li>
+                        <li><a href="#modulo-registrar-empleado" class="subopcion-link">Registrar empleado</a></li>
+                        <li><a href="#modulo-turnos-conductores" class="subopcion-link">Disponibilidad y turnos</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 3. Menú e inventario -->
+            <div class="grupo-desplegable">
+                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuInventario" aria-expanded="false" aria-controls="menuInventario">
+                    <span>🍾 Menú e inventario</span>
+                    <span class="flecha-desplegable">⌄</span>
+                </button>
+                <div class="collapse" id="menuInventario">
+                    <ul class="lista-subopciones">
+                        <li><a href="#modulo-productos" class="subopcion-link">Administrar productos</a></li>
+                        <li><a href="#modulo-categorias-precios" class="subopcion-link">Categorías y precios</a></li>
+                        <li><a href="#modulo-existencias" class="subopcion-link">Control de existencias</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4. Pedidos y mesas -->
+            <div class="grupo-desplegable">
+                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPedidosMesas" aria-expanded="false" aria-controls="menuPedidosMesas">
+                    <span>📋 Pedidos y mesas</span>
+                    <span class="flecha-desplegable">⌄</span>
+                </button>
+                <div class="collapse" id="menuPedidosMesas">
+                    <ul class="lista-subopciones">
+                        <li><a href="#modulo-pedidos-activos" class="subopcion-link">Pedidos en curso</a></li>
+                        <li><a href="#modulo-estado-mesas" class="subopcion-link">Estado de mesas</a></li>
+                        <li><a href="#modulo-reservas-caja" class="subopcion-link">Reservas y caja</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5. Promociones y eventos -->
+            <div class="grupo-desplegable">
+                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPromociones" aria-expanded="false" aria-controls="menuPromociones">
+                    <span>🎉 Promociones y eventos</span>
+                    <span class="flecha-desplegable">⌄</span>
+                </button>
+                <div class="collapse" id="menuPromociones">
+                    <ul class="lista-subopciones">
+                        <li><a href="#modulo-promociones" class="subopcion-link">Ofertas y combos</a></li>
+                        <li><a href="#modulo-eventos-bar" class="subopcion-link">Eventos especiales</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CATEGORÍA 2: CONTROL Y SUPERVISIÓN -->
+            <div class="categoria-sidebar">CONTROL Y SUPERVISIÓN</div>
+
+            <!-- 6. Reportes y métricas -->
+            <div class="grupo-desplegable">
+                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuReportes" aria-expanded="false" aria-controls="menuReportes">
+                    <span>📊 Reportes y métricas</span>
+                    <span class="flecha-desplegable">⌄</span>
+                </button>
+                <div class="collapse" id="menuReportes">
+                    <ul class="lista-subopciones">
+                        <li><a href="#modulo-reportes-ventas" class="subopcion-link">Reporte de ventas</a></li>
+                        <li><a href="#modulo-movimientos" class="subopcion-link">Historial de movimientos</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 7. Seguridad y autoridad -->
+            <div class="grupo-desplegable pb-3">
+                <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuSeguridad" aria-expanded="false" aria-controls="menuSeguridad">
+                    <span>🛡️ Seguridad y autoridad</span>
+                    <span class="flecha-desplegable">⌄</span>
+                </button>
+                <div class="collapse" id="menuSeguridad">
+                    <ul class="lista-subopciones">
+                        <li><a href="#modulo-auditoria" class="subopcion-link">Auditoría de accesos</a></li>
+                        <li><a href="#modulo-permisos-rol" class="subopcion-link">Control de autoridad</a></li>
+                    </ul>
+                </div>
+            </div>
         </aside>
 
-        <!-- ÁREA DERECHA DE CONTENIDO -->
-        <main class="area-contenido-admin flex-grow-1 p-4">
-            <div class="row g-4 align-items-start">
+        <!-- ÁREA DE TRABAJO PRINCIPAL (DASHBOARD) -->
+        <main class="area-trabajo-admin flex-grow-1 p-3 p-md-4">
 
-                <!-- TARJETA CENTRAL: LA OFICINA BAR -->
-                <div class="col-12 col-lg-8">
-                    <div class="tarjeta-marca-bar d-flex flex-column align-items-center justify-content-center text-center">
-                        <h1 class="titulo-la-oficina m-0">La Oficina</h1>
-                        <h3 class="subtitulo-bar m-0 mt-1">BAR</h3>
+            <!-- ENCABEZADO DEL DASHBOARD -->
+            <div class="encabezado-dashboard mb-4">
+                <h1 class="titulo-dashboard mb-1">Panel de administración</h1>
+                <p class="subtitulo-dashboard mb-0">
+                    Bienvenido, Administrador. Resumen general de <strong>LA OFICINA BAR</strong>.
+                </p>
+            </div>
+
+            <!-- A. INDICADORES GENERALES (4 TARJETAS SUPERIORES) -->
+            <section class="mb-4" aria-label="Indicadores generales">
+                <div class="row g-3">
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="tarjeta-indicador">
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <span class="etiqueta-indicador">Pedidos de hoy</span>
+                                <span class="icono-indicador">🛍️</span>
+                            </div>
+                            <div class="valor-indicador">28</div>
+                            <div class="detalle-indicador">Pedidos realizados durante el día</div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="tarjeta-indicador">
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <span class="etiqueta-indicador">Personal registrado</span>
+                                <span class="icono-indicador">👥</span>
+                            </div>
+                            <div class="valor-indicador">12</div>
+                            <div class="detalle-indicador">Empleados y conductores activos</div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="tarjeta-indicador">
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <span class="etiqueta-indicador">Mesas ocupadas</span>
+                                <span class="icono-indicador">🪑</span>
+                            </div>
+                            <div class="valor-indicador">8 / 15</div>
+                            <div class="detalle-indicador">8 ocupadas · 7 disponibles</div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <div class="tarjeta-indicador tarjeta-alerta-baja">
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <span class="etiqueta-indicador">Existencias bajas</span>
+                                <span class="icono-indicador">⚠️</span>
+                            </div>
+                            <div class="valor-indicador">5</div>
+                            <div class="detalle-indicador">Productos próximos a agotarse</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- B. ESTADÍSTICAS Y VENTAS -->
+            <section class="tarjeta-seccion mb-4" aria-label="Estadísticas y ventas">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                    <div>
+                        <h2 class="titulo-seccion mb-1">Estadísticas y ventas</h2>
+                        <p class="descripcion-seccion mb-0">Comportamiento de las ventas de LA OFICINA BAR</p>
+                    </div>
+
+                    <div class="d-flex gap-2" role="group" aria-label="Periodo de ventas">
+                        <button type="button" class="btn-periodo activo" data-periodo="dia">Día</button>
+                        <button type="button" class="btn-periodo" data-periodo="semana">Semana</button>
+                        <button type="button" class="btn-periodo" data-periodo="mes">Mes</button>
                     </div>
                 </div>
 
-                <!-- TARJETA DERECHA: PERFIL DEL ADMINISTRADOR -->
-                <div class="col-12 col-lg-4">
-                    <div class="tarjeta-perfil-admin d-flex flex-column align-items-center">
-                        <div class="avatar-perfil-admin mb-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" fill="#f6f1df" viewBox="0 0 16 16">
-                                <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4"/>
-                            </svg>
+                <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-3">
+                    <div class="resumen-ventas-valor" id="totalVentasPeriodo">$1.840.000 COP</div>
+                    <div class="resumen-ventas-sub" id="etiquetaVentasPeriodo">Ventas acumuladas hoy (28 pedidos)</div>
+                </div>
+
+                <div class="contenedor-grafica">
+                    <svg id="graficaVentasSvg" viewBox="0 0 640 210" class="w-100" role="img" aria-label="Gráfica de ventas">
+                        <!-- Barras y etiquetas generadas dinámicamente por script -->
+                    </svg>
+                </div>
+            </section>
+
+            <!-- FILA INFERIOR: C. ACTIVIDAD RECIENTE Y D. ALERTAS IMPORTANTES -->
+            <div class="row g-4">
+
+                <!-- C. ACTIVIDAD RECIENTE -->
+                <div class="col-12 col-xl-7">
+                    <section class="tarjeta-seccion h-100" aria-label="Actividad reciente">
+                        <div class="mb-3">
+                            <h2 class="titulo-seccion mb-1">Actividad reciente</h2>
+                            <p class="descripcion-seccion mb-0">Últimos movimientos registrados en el sistema</p>
                         </div>
 
-                        <div class="caja-datos-admin w-100">
-                            <p class="mb-2">Nobre:</p>
-                            <p class="mb-2">cargo:</p>
-                            <p class="mb-0">telefono</p>
+                        <div class="table-responsive">
+                            <table class="table tabla-actividad align-middle mb-0">
+                                <thead>
+                                    <tr>
+                                        <th>Tipo</th>
+                                        <th>Detalle</th>
+                                        <th>Hora</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Pedido</td>
+                                        <td>Nuevo pedido registrado · Pedido #028 (Mesa 4)</td>
+                                        <td>15:32</td>
+                                        <td><span class="badge-estado estado-ok">Registrado</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Usuario</td>
+                                        <td>Nuevo usuario / empleado registrado en el sistema</td>
+                                        <td>14:50</td>
+                                        <td><span class="badge-estado estado-info">Nuevo</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Producto</td>
+                                        <td>Modificación de precio y stock · Ron Añejo 750ml</td>
+                                        <td>14:15</td>
+                                        <td><span class="badge-estado estado-ok">Actualizado</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Transacción</td>
+                                        <td>Cierre de cuenta y pago registrado · Mesa 2 ($145.000)</td>
+                                        <td>13:40</td>
+                                        <td><span class="badge-estado estado-ok">Completado</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
                         </div>
-                    </div>
+                    </section>
+                </div>
+
+                <!-- D. ALERTAS IMPORTANTES -->
+                <div class="col-12 col-xl-5">
+                    <section class="tarjeta-seccion h-100" aria-label="Alertas importantes">
+                        <div class="mb-3">
+                            <h2 class="titulo-seccion mb-1">Alertas importantes</h2>
+                            <p class="descripcion-seccion mb-0">Situaciones que requieren atención del administrador</p>
+                        </div>
+
+                        <div class="lista-alertas d-flex flex-column gap-3">
+                            <div class="alerta-item alerta-critica">
+                                <div class="alerta-titulo">⚠️ Producto agotado: Cerveza Artesanal Rubia</div>
+                                <p class="alerta-texto mb-0">Stock en 0 unidades. Reponer inventario antes del turno nocturno.</p>
+                            </div>
+
+                            <div class="alerta-item alerta-advertencia">
+                                <div class="alerta-titulo">📉 Próximos a agotarse (4 productos)</div>
+                                <p class="alerta-texto mb-0">Aguardiente, Whisky Estándar, Hielo en bolsa y Limones por debajo del mínimo.</p>
+                            </div>
+
+                            <div class="alerta-item alerta-reserva">
+                                <div class="alerta-titulo">📅 3 reservas pendientes por confirmar</div>
+                                <p class="alerta-texto mb-0">Solicitudes de mesa para hoy entre las 19:00 y las 21:30.</p>
+                            </div>
+                        </div>
+                    </section>
                 </div>
 
             </div>
-        </main>
 
+            <p class="nota-simulada mt-3 mb-0">
+                Vista inicial del dashboard administrativo con datos de demostración para LA OFICINA BAR · OPTIBAR.
+            </p>
+        </main>
     </div>
 
-    <!-- FOOTER CONÓCENOS -->
-    <footer class="footer-conocenos py-3 mt-auto">
-        <div class="container text-center text-md-start">
-            <div class="row align-items-center">
-                <div class="col-md-4 mb-2 mb-md-0">
-                    <h3 class="fw-bold text-uppercase mb-1">CONÓCENOS</h3>
-                </div>
-                <div class="col-md-4 mb-2 mb-md-0">
-                    <h6 class="fw-bold text-uppercase mb-1">CONTACTO</h6>
-                    <p class="mb-0">Teléfono:67</p>
-                    <p class="mb-0">Dirección:</p>
-                </div>
-                <div class="col-md-4">
-                    <h6 class="fw-bold text-uppercase mb-1">REDES SOCIALES</h6>
-                    <p class="mb-0">Instagram:</p>
-                    <p class="mb-0">TikTok:</p>
-                </div>
-            </div>
-        </div>
+    <!-- PIE DE PÁGINA DEL PANEL -->
+    <footer class="footer-admin bg-dark text-white py-2 px-3 text-center">
+        <span>LA OFICINA BAR · OPTIBAR</span>
     </footer>
 
+    <!-- Bootstrap Bundle local (necesario para los menús desplegables .collapse) -->
+    <script src="estilos_css/bootstrap.bundle.min.js"></script>
+    <script>
+        // Toggle menú lateral en móviles
+        const btnToggle = document.getElementById('btnToggleSidebar');
+        const sidebarAdmin = document.getElementById('sidebarAdmin');
+        if (btnToggle && sidebarAdmin) {
+            btnToggle.addEventListener('click', function () {
+                sidebarAdmin.classList.toggle('abierto');
+            });
+        }
+
+        // Gráfica de ventas por Día / Semana / Mes
+        const datosVentas = {
+            dia: {
+                total: '$1.840.000 COP',
+                subtitulo: 'Ventas acumuladas hoy (28 pedidos)',
+                etiquetas: ['10h', '12h', '14h', '16h', '18h', '20h', '22h'],
+                valores: [120, 260, 340, 290, 410, 520, 380]
+            },
+            semana: {
+                total: '$11.450.000 COP',
+                subtitulo: 'Ventas acumuladas esta semana',
+                etiquetas: ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'],
+                valores: [980, 1120, 1290, 1480, 2150, 2640, 1790]
+            },
+            mes: {
+                total: '$43.900.000 COP',
+                subtitulo: 'Ventas acumuladas este mes',
+                etiquetas: ['Sem 1', 'Sem 2', 'Sem 3', 'Sem 4'],
+                valores: [9400, 10800, 11600, 12100]
+            }
+        };
+
+        const svgGrafica = document.getElementById('graficaVentasSvg');
+        const totalVentasEl = document.getElementById('totalVentasPeriodo');
+        const etiquetaVentasEl = document.getElementById('etiquetaVentasPeriodo');
+        const botonesPeriodo = document.querySelectorAll('.btn-periodo');
+
+        function renderizarGrafica(periodo) {
+            const info = datosVentas[periodo] || datosVentas.dia;
+            totalVentasEl.textContent = info.total;
+            etiquetaVentasEl.textContent = info.subtitulo;
+
+            const maxVal = Math.max(...info.valores);
+            const anchoTotal = 640;
+            const altoBase = 165;
+            const maxAlturaBarra = 125;
+            const n = info.valores.length;
+            const espacioX = anchoTotal / n;
+            const anchoBarra = Math.min(54, espacioX * 0.48);
+
+            let contenidoSvg = `
+                <line x1="20" y1="${altoBase}" x2="${anchoTotal - 20}" y2="${altoBase}" stroke="#8c939a" stroke-width="2" />
+            `;
+
+            info.valores.forEach((val, idx) => {
+                const altura = Math.max(12, Math.round((val / maxVal) * maxAlturaBarra));
+                const x = Math.round(idx * espacioX + (espacioX - anchoBarra) / 2);
+                const y = altoBase - altura;
+                const etiqueta = info.etiquetas[idx];
+
+                contenidoSvg += `
+                    <rect x="${x}" y="${y}" width="${anchoBarra}" height="${altura}" rx="5" fill="#212529" />
+                    <rect x="${x}" y="${y}" width="${anchoBarra}" height="6" rx="3" fill="#d4a373" />
+                    <text x="${x + anchoBarra / 2}" y="${y - 7}" text-anchor="middle" fill="#1f2328" font-family="Arial Black, sans-serif" font-size="11">${val}k</text>
+                    <text x="${x + anchoBarra / 2}" y="${altoBase + 20}" text-anchor="middle" fill="#343a40" font-family="Arial Black, sans-serif" font-size="12">${etiqueta}</text>
+                `;
+            });
+
+            svgGrafica.innerHTML = contenidoSvg;
+        }
+
+        botonesPeriodo.forEach((btn) => {
+            btn.addEventListener('click', function () {
+                botonesPeriodo.forEach((b) => b.classList.remove('activo'));
+                this.classList.add('activo');
+                renderizarGrafica(this.dataset.periodo);
+            });
+        });
+
+        renderizarGrafica('dia');
+    </script>
 </body>
 </html>

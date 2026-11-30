@@ -1,182 +1,340 @@
-/* Tipografía general */
-body.fondo-crema-admin {
+/* Base tipográfica en Arial Black */
+body.cuerpo-admin {
     font-family: 'Arial Black', Gadget, sans-serif;
-    background-color: #f6f1df !important;
-    min-height: 100vh;
+    background-color: #f6f1df;
+    color: #1f2328;
     margin: 0;
 }
 
 /* Barra superior */
 .barra-superior-admin {
-    background-color: #212529 !important;
-    border-bottom: 2px solid #343a40;
+    border-bottom: 3px solid #d4a373;
+    z-index: 1050;
 }
 
-.titulo-optibar-admin {
-    font-size: 1.45rem;
+.marca-barra-admin {
+    font-size: 1.25rem;
     letter-spacing: -0.5px;
 }
 
-.badge-rol-admin {
-    background-color: #f5deb3;
-    color: #212529;
-    font-size: 0.78rem;
-    font-weight: bold;
-    padding: 6px 12px;
+.submarca-barra {
+    font-size: 0.75rem;
+    color: #d4a373;
+    letter-spacing: 0;
+}
+
+.insignia-rol-admin {
+    background-color: #d4a373;
+    color: #111111;
+    font-size: 0.75rem;
+    padding: 0.3rem 0.7rem;
     border-radius: 6px;
 }
 
 .btn-salir-admin {
-    background-color: #212529;
+    background-color: #343a40;
     color: #ffffff;
-    border: 1px solid #adb5bd;
-    font-size: 0.78rem;
-    font-weight: bold;
-    padding: 5px 12px;
+    border: 1.5px solid #d4a373;
+    font-size: 0.75rem;
+    padding: 0.28rem 0.65rem;
     border-radius: 6px;
-    text-decoration: none;
 }
 
 .btn-salir-admin:hover {
+    background-color: #d4a373;
+    color: #111111;
+}
+
+.btn-menu-movil {
     background-color: #343a40;
     color: #ffffff;
-}
-
-/* Panel lateral izquierdo SIEMPRE FIJO y sin botón de líneas */
-aside.panel-lateral-fijo-admin,
-.panel-lateral-fijo-admin {
-    width: 225px;
-    min-width: 225px;
-    background-color: #e2e6ea !important;
-    border-right: 2px solid #c5b393;
-    padding: 1rem 0.85rem;
-}
-
-.encabezado-panel-admin {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    margin-bottom: 1rem;
-    padding: 0 0.25rem;
-}
-
-.titulo-panel-admin {
-    font-size: 0.75rem;
-    font-weight: bold;
-    color: #212529;
-    letter-spacing: 0.5px;
-}
-
-a.btn-opcion-admin,
-.btn-opcion-admin {
-    display: block;
-    width: 100%;
-    background-color: #ffffff !important;
-    color: #212529 !important;
-    border: 1.5px solid #495057 !important;
+    border: 1.5px solid #d4a373;
     border-radius: 6px;
+    padding: 0.2rem 0.55rem;
+    font-size: 1rem;
+}
+
+/* Menú lateral desplegable */
+.sidebar-admin {
+    width: 275px;
+    min-width: 275px;
+    background-color: #eceef0;
+    border-right: 2.5px solid #5c636a;
+}
+
+.sidebar-encabezado {
+    padding: 0.9rem 1rem 0.5rem;
+    border-bottom: 1.5px solid #cfd4da;
+}
+
+.titulo-sidebar-superior {
+    font-size: 0.78rem;
+    color: #343a40;
+    letter-spacing: 0.4px;
+}
+
+.item-inicio-activo {
+    background-color: #ffffff;
+    color: #111111;
+    border: 2px solid #d4a373;
+    border-radius: 8px;
     padding: 0.55rem 0.75rem;
-    font-size: 0.75rem;
-    text-align: center;
-    text-decoration: none !important;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
-    transition: background-color 0.2s ease, transform 0.15s ease;
+    font-size: 0.85rem;
+    text-align: left;
 }
 
-a.btn-opcion-admin:hover,
-.btn-opcion-admin:hover {
-    background-color: #f8f9fa !important;
-    color: #000000 !important;
-    transform: translateY(-1px);
+.etiqueta-activo {
+    background-color: #d4a373;
+    color: #111111;
+    font-size: 0.65rem;
+    padding: 0.15rem 0.45rem;
+    border-radius: 5px;
 }
 
-/* Tarjeta central La Oficina BAR */
-div.tarjeta-marca-bar,
-.tarjeta-marca-bar {
-    background-color: #cfd5dc !important;
-    border: 1.5px solid #495057;
-    border-radius: 8px;
-    min-height: 290px;
-    padding: 2rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+.categoria-sidebar {
+    font-size: 0.72rem;
+    color: #8c5a2b;
+    padding: 0.85rem 1rem 0.3rem;
+    letter-spacing: 0.4px;
 }
 
-.titulo-la-oficina {
-    font-size: 3.1rem;
-    color: #2b2f33;
-    letter-spacing: -1px;
-}
-
-.subtitulo-bar {
-    font-size: 1.75rem;
-    color: #2b2f33;
-}
-
-/* Tarjeta derecha de perfil */
-div.tarjeta-perfil-admin,
-.tarjeta-perfil-admin {
-    background-color: #cfd5dc !important;
-    border: 1.5px solid #495057;
-    border-radius: 8px;
-    padding: 1.35rem 1rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-.avatar-perfil-admin {
-    width: 76px;
-    height: 76px;
-    border-radius: 50%;
-    background-color: #212529;
-    border: 3px solid #d4a373;
+.btn-grupo-sidebar {
+    width: 100%;
+    background-color: transparent;
+    color: #1f2328;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
+    text-align: left;
+    transition: background-color 0.15s ease;
 }
 
-div.caja-datos-admin,
-.caja-datos-admin {
-    background-color: #ffffff !important;
-    border: 1.5px solid #495057;
-    border-radius: 8px;
-    padding: 1rem 1.1rem;
-    min-height: 155px;
-    font-size: 0.75rem;
-    color: #212529;
+.btn-grupo-sidebar:hover {
+    background-color: #dfe3e7;
 }
 
-/* Footer estándar */
-footer.footer-conocenos,
-.footer-conocenos {
-    background-color: #212529 !important;
-    color: #f8f9fa !important;
-    border-top: 3px solid #d4a373;
+.flecha-desplegable {
+    font-size: 0.95rem;
+    color: #343a40;
 }
 
-.footer-conocenos h3 {
+.lista-subopciones {
+    list-style: none;
+    margin: 0.15rem 0 0.4rem;
+    padding: 0 0.6rem 0 1.85rem;
+}
+
+.subopcion-link {
+    display: block;
+    padding: 0.32rem 0.55rem;
+    font-size: 0.74rem;
+    color: #343a40;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.subopcion-link:hover {
+    background-color: #cfd3d7;
+    color: #111111;
+}
+
+/* Área de trabajo principal */
+.area-trabajo-admin {
+    background-color: #f6f1df;
+}
+
+.titulo-dashboard {
+    font-size: 1.7rem;
+    color: #111111;
+}
+
+.subtitulo-dashboard {
+    font-size: 0.85rem;
+    color: #4b525a;
+}
+
+/* A. Tarjetas de indicadores */
+.tarjeta-indicador {
+    background-color: #eceef0;
+    border: 2.5px solid #5c636a;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    height: 100%;
+}
+
+.tarjeta-alerta-baja {
+    border-color: #b5651d;
+}
+
+.etiqueta-indicador {
+    font-size: 0.78rem;
+    color: #343a40;
+}
+
+.icono-indicador {
     font-size: 1.1rem;
 }
 
-.footer-conocenos h6 {
+.valor-indicador {
+    font-size: 1.65rem;
+    color: #111111;
+    line-height: 1.15;
+    margin-bottom: 0.25rem;
+}
+
+.detalle-indicador {
+    font-size: 0.68rem;
+    color: #4b525a;
+}
+
+/* Tarjetas de sección (B, C, D) */
+.tarjeta-seccion {
+    background-color: #eceef0;
+    border: 2.5px solid #5c636a;
+    border-radius: 10px;
+    padding: 1.2rem 1.35rem;
+}
+
+.titulo-seccion {
+    font-size: 1.1rem;
+    color: #111111;
+}
+
+.descripcion-seccion {
+    font-size: 0.74rem;
+    color: #4b525a;
+}
+
+/* Botones Día / Semana / Mes */
+.btn-periodo {
+    background-color: #cfd3d7;
+    color: #1f2328;
+    border: 2px solid #5c636a;
+    border-radius: 6px;
+    padding: 0.28rem 0.75rem;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.btn-periodo.activo,
+.btn-periodo:hover {
+    background-color: #212529;
+    color: #ffffff;
+    border-color: #212529;
+}
+
+.resumen-ventas-valor {
+    font-size: 1.3rem;
+    color: #111111;
+}
+
+.resumen-ventas-sub {
+    font-size: 0.74rem;
+    color: #4b525a;
+}
+
+.contenedor-grafica {
+    background-color: #f6f1df;
+    border: 2px solid #5c636a;
+    border-radius: 8px;
+    padding: 0.6rem;
+}
+
+/* C. Tabla de actividad reciente */
+.tabla-actividad th {
+    font-size: 0.74rem;
+    color: #111111;
+    border-bottom: 2px solid #5c636a;
+}
+
+.tabla-actividad td {
+    font-size: 0.73rem;
+    color: #1f2328;
+    border-bottom: 1px solid #cfd4da;
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+}
+
+.badge-estado {
+    display: inline-block;
+    padding: 0.2rem 0.55rem;
+    border-radius: 5px;
+    font-size: 0.66rem;
+}
+
+.estado-ok {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #8fd19e;
+}
+
+.estado-info {
+    background-color: #f8e5c8;
+    color: #6b3e07;
+    border: 1px solid #d4a373;
+}
+
+/* D. Alertas importantes */
+.alerta-item {
+    border-radius: 8px;
+    padding: 0.75rem 0.9rem;
+    border: 2px solid #5c636a;
+}
+
+.alerta-critica {
+    background-color: #f8d7da;
+    border-color: #a71d2a;
+}
+
+.alerta-advertencia {
+    background-color: #fff3cd;
+    border-color: #b5651d;
+}
+
+.alerta-reserva {
+    background-color: #dfe3e7;
+    border-color: #343a40;
+}
+
+.alerta-titulo {
+    font-size: 0.78rem;
+    color: #111111;
+    margin-bottom: 0.2rem;
+}
+
+.alerta-texto {
+    font-size: 0.7rem;
+    color: #212529;
+}
+
+.nota-simulada {
+    font-size: 0.68rem;
+    color: #4b525a;
+}
+
+/* Footer */
+.footer-admin {
+    border-top: 3px solid #d4a373;
     font-size: 0.75rem;
     color: #d4a373;
 }
 
-.footer-conocenos p {
-    font-size: 0.65rem;
-    line-height: 1.3;
-}
-
-/* Ajuste responsivo para pantallas pequeñas */
-@media (max-width: 767.98px) {
-    .contenedor-admin-principal {
-        flex-direction: column;
+/* Responsivo */
+@media (max-width: 991.98px) {
+    .sidebar-admin {
+        position: fixed;
+        top: 52px;
+        left: -280px;
+        bottom: 0;
+        z-index: 1040;
+        overflow-y: auto;
+        transition: left 0.2s ease;
     }
 
-    aside.panel-lateral-fijo-admin,
-    .panel-lateral-fijo-admin {
-        width: 100%;
-        min-width: 100%;
-        border-right: none;
-        border-bottom: 2px solid #c5b393;
+    .sidebar-admin.abierto {
+        left: 0;
     }
 }
