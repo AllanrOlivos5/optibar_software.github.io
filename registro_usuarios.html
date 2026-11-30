@@ -4,24 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OptiBar - Registro de Usuario</title>
-    
+
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del registro -->
-    <link rel="stylesheet" href="estilos_css/registro_usuarios.css">
+    <link rel="stylesheet" href="estilos_css/registro_usuarios.css?v=1">
 </head>
-<body class="fondo-bar-cálido d-flex flex-column min-vh-100">
+<body class="fondo-crema-registro d-flex flex-column min-vh-100">
 
-    <!-- BARRA DE NAVEGACIÓN UNIFICADA (SIN BARRA DE BÚSQUEDA) -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
-        <div class="container-fluid d-flex align-items-center justify-content-between">
-            
-            <!-- MARCA PRINCIPAL IZQUIERDA -->
-            <a class="navbar-brand fw-bold fs-3 text-white m-0" href="index.html">OPTIBAR</a>
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2 barra-superior-registro">
+        <div class="container-fluid d-flex align-items-center justify-content-between gap-3">
 
-            <!-- DERECHA: OPTIBAR + SLOGAN + ENLACES DE NAVEGACIÓN DE CORRIDO -->
-            <div class="d-flex align-items-center gap-3">
-                <div class="text-end marca-superior-derecha">
+            <!-- MARCA IZQUIERDA -->
+            <a class="navbar-brand titulo-marca-izq text-white m-0 p-0" href="index.html">OPTIBAR</a>
+
+            <!-- DERECHA: OPTIBAR + SLOGAN + ENLACES DE NAVEGACIÓN -->
+            <div class="d-flex align-items-center gap-3 ms-auto">
+                <div class="text-end marca-superior-derecha d-none d-md-block">
                     <h6 class="titulo-optibar-header fw-bold">OPTIBAR</h6>
                     <p class="eslogan-optibar-header fw-bold text-uppercase">Administra • Optimiza • Destaca</p>
                 </div>
@@ -39,83 +39,87 @@
         </div>
     </nav>
 
-    <!-- CONTENEDOR PRINCIPAL -->
-    <div class="container mt-4 mb-5 flex-grow-1">
-        <div class="row d-flex align-items-stretch contenedor-altura-completa">
-            
-            <!-- COLUMNA IZQUIERDA: Marca sin recuadro negro, textos en gris oscuro -->
-            <div class="col-md-6 border-divider-vertical d-flex flex-column justify-content-center align-items-center text-center p-4">
-                <h1 class="fw-bold mb-3 titulo-optibar-suelto-oscuro">OPTIBAR</h1>
-                <p class="fw-bold text-uppercase mb-3 texto-subtitulo-oscuro">BAR LA OFICINA</p>
-                <p class="texto-eslogan-oscuro fw-bold mb-0">Administra • Optimiza • Destaca</p>
-            </div>
+    <!-- CUERPO PRINCIPAL DEL REGISTRO -->
+    <main class="zona-principal-registro flex-grow-1 d-flex align-items-stretch py-2">
+        <div class="container-fluid px-4 px-lg-5 d-flex">
+            <div class="row align-items-center w-100 g-3 mx-0">
 
-            <!-- COLUMNA DERECHA: Formulario de Registro -->
-            <div class="col-md-6 d-flex align-items-center p-4">
-                <div class="w-100 p-4 caja-formulario-gris shadow-sm">
-                    
-                    <h4 class="fw-bold mb-2 text-dark">Registro de Usuario</h4>
-                    <p class="mb-3 text-muted texto-arial-black" style="font-size: 0.75rem;">
-                        Crea tu cuenta para disfrutar de OptiBar
-                    </p>
-
-                    <form>
-                        <div class="row">
-                            <div class="col-6 mb-2">
-                                <label class="form-label fw-bold small mb-1">Nombres:</label>
-                                <input type="text" class="form-control form-control-sm input-fondo-oscuro">
-                            </div>
-                            <div class="col-6 mb-2">
-                                <label class="form-label fw-bold small mb-1">Apellidos:</label>
-                                <input type="text" class="form-control form-control-sm input-fondo-oscuro">
-                            </div>
+                <!-- COLUMNA IZQUIERDA: MISMO TÍTULO GRANDE DE "LA OFICINA BAR" DEL LOGIN -->
+                <div class="col-12 col-lg-6 d-flex flex-column align-items-center justify-content-center text-center">
+                    <div class="bloque-marca-registro d-inline-flex align-items-center justify-content-center gap-4">
+                        <div class="columna-la-oficina text-start">
+                            <div class="palabra-la">LA</div>
+                            <div class="palabra-oficina">OFICINA</div>
                         </div>
-
-                        <div class="mb-2">
-                            <label class="form-label fw-bold small mb-1">Tipo de Documento:</label>
-                            <select class="form-select form-select-sm input-fondo-oscuro">
-                                <option selected>Cédula de Ciudadanía</option>
-                                <option value="1">Tarjeta de Identidad</option>
-                                <option value="2">Cédula de Extranjería</option>
-                                <option value="3">Pasaporte</option>
-                            </select>
-                        </div>
-
-                        <div class="mb-2">
-                            <label class="form-label fw-bold small mb-1">Número de Documento:</label>
-                            <input type="number" class="form-control form-control-sm input-fondo-oscuro">
-                        </div>
-
-                        <div class="mb-2">
-                            <label class="form-label fw-bold small mb-1">Correo Electrónico:</label>
-                            <input type="email" class="form-control form-control-sm input-fondo-oscuro">
-                        </div>
-
-                        <div class="mb-2">
-                            <label class="form-label fw-bold small mb-1">Password:</label>
-                            <input type="password" class="form-control form-control-sm input-fondo-oscuro">
-                        </div>
-
-                        <div class="mb-3">
-                            <span class="small">¿Ya tienes cuenta? </span>
-                            <a href="login_usuarios.html" class="text-primary fw-bold small text-decoration-underline">
-                                Inicia sesión
-                            </a>
-                        </div>
-
-                        <!-- Botón Registrarse (Redirecciona al login) -->
-                        <div class="text-end">
-                            <a href="login_usuarios.html" class="btn btn-dark btn-sm px-4 py-1 fw-bold text-decoration-none">
-                                Registrarse
-                            </a>
-                        </div>
-                    </form>
-
+                        <div class="palabra-bar-gigante">BAR</div>
+                    </div>
+                    <p class="subtitulo-eslogan-registro mt-3 mb-0">Administra • Optimiza • Destaca</p>
                 </div>
-            </div>
 
+                <!-- DIVISOR VERTICAL CENTRAL -->
+                <div class="col-lg-1 d-none d-lg-flex justify-content-center align-self-stretch">
+                    <div class="divisor-vertical-registro"></div>
+                </div>
+
+                <!-- COLUMNA DERECHA: FORMULARIO DE REGISTRO DE USUARIO -->
+                <div class="col-12 col-lg-5 d-flex justify-content-center">
+                    <div class="caja-formulario-registro w-100">
+                        <h2 class="titulo-form-registro mb-1">Registro de Usuario</h2>
+                        <p class="subtitulo-form-registro mb-3">Crea tu cuenta para disfrutar de OptiBar</p>
+
+                        <form action="#" method="post">
+                            <div class="row g-2 mb-3">
+                                <div class="col-12 col-sm-6">
+                                    <label for="nombres" class="form-label etiqueta-campo-registro">Nombres:</label>
+                                    <input type="text" id="nombres" name="nombres" class="form-control campo-input-registro" required>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <label for="apellidos" class="form-label etiqueta-campo-registro">Apellidos:</label>
+                                    <input type="text" id="apellidos" name="apellidos" class="form-control campo-input-registro" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="tipoDocumento" class="form-label etiqueta-campo-registro">Tipo de Documento:</label>
+                                <select id="tipoDocumento" name="tipoDocumento" class="form-select campo-input-registro">
+                                    <option value="CC" selected>Cédula de Ciudadanía</option>
+                                    <option value="CE">Cédula de Extranjería</option>
+                                    <option value="TI">Tarjeta de Identidad</option>
+                                    <option value="PP">Pasaporte</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="numeroDocumento" class="form-label etiqueta-campo-registro">Número de Documento:</label>
+                                <input type="text" id="numeroDocumento" name="numeroDocumento" class="form-control campo-input-registro" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="correoElectronico" class="form-label etiqueta-campo-registro">Correo Electrónico:</label>
+                                <input type="email" id="correoElectronico" name="correoElectronico" class="form-control campo-input-registro" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="password" class="form-label etiqueta-campo-registro">Password:</label>
+                                <input type="password" id="password" name="password" class="form-control campo-input-registro" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <p class="texto-login-registro m-0">
+                                    ¿Ya tienes cuenta? <a href="login_usuarios.html" class="enlace-auxiliar-registro">Inicia sesión</a>
+                                </p>
+                            </div>
+
+                            <div class="d-flex justify-content-end">
+                                <button type="submit" class="btn-registrarse-registro">Registrarse</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
         </div>
-    </div>
+    </main>
 
     <!-- SECCIÓN CONÓCENOS (FOOTER) -->
     <footer class="footer-conocenos py-3 mt-auto">
@@ -123,15 +127,14 @@
             <div class="row align-items-center">
                 <div class="col-md-4 mb-2 mb-md-0">
                     <h3 class="fw-bold text-uppercase mb-1">CONÓCENOS</h3>
-                    <p class="text-muted mb-0">OptiBar - Sistema de gestión para el bar La Oficina.</p>
                 </div>
                 <div class="col-md-4 mb-2 mb-md-0">
-                    <h6 class="fw-bold text-uppercase mb-1">Contacto</h6>
+                    <h6 class="fw-bold text-uppercase mb-1">CONTACTO</h6>
                     <p class="mb-0">Teléfono:</p>
                     <p class="mb-0">Dirección:</p>
                 </div>
                 <div class="col-md-4">
-                    <h6 class="fw-bold text-uppercase mb-1">Redes Sociales</h6>
+                    <h6 class="fw-bold text-uppercase mb-1">REDES SOCIALES</h6>
                     <p class="mb-0">Instagram:</p>
                     <p class="mb-0">TikTok:</p>
                 </div>
@@ -141,4 +144,3 @@
 
 </body>
 </html>
-

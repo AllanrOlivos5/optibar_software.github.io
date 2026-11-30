@@ -1,66 +1,26 @@
-/* Tipografía Arial Black */
-body {
+/* Tipografía general en Arial Black */
+body.fondo-crema-registro {
     font-family: 'Arial Black', Gadget, sans-serif;
-}
-
-.texto-arial-black {
-    font-family: 'Arial Black', Gadget, sans-serif;
-}
-
-/* Fondo con tonos cálidos ambiente bar */
-.fondo-bar-cálido {
-    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd0 100%) !important;
+    background-color: #f6f1df !important;
     min-height: 100vh;
+    margin: 0;
 }
 
-/* Contenedor principal */
-.contenedor-altura-completa {
-    min-height: 70vh;
+/* Barra superior */
+.barra-superior-registro {
+    z-index: 1050;
 }
 
-/* Línea divisoria vertical */
-.border-divider-vertical {
-    border-right: 3px solid #d4a373;
+.titulo-marca-izq {
+    font-size: 1.45rem;
+    letter-spacing: -0.5px;
 }
 
-/* Cuadro grande del formulario en gris claro */
-.caja-formulario-gris {
-    background-color: #e9ecef !important;
-    border: 2px solid #ced4da;
-    border-radius: 8px;
-}
-
-/* Campos de entrada en gris más oscuro */
-.input-fondo-oscuro {
-    background-color: #ced4da !important;
-    border: 2px solid #6c757d !important;
-    color: #212529 !important;
-    font-weight: bold;
-}
-
-/* TÍTULO OPTIBAR GIGANTE SUELTO A LA IZQUIERDA */
-.titulo-optibar-suelto-oscuro {
-    font-size: 5.5rem;
-    letter-spacing: -1px;
-    line-height: 1;
+.nav-link {
     white-space: nowrap;
-    color: #212529 !important;
 }
 
-/* Subtítulo BAR LA OFICINA */
-.texto-subtitulo-oscuro {
-    color: #343a40 !important;
-    font-size: 1.6rem;
-    letter-spacing: 1px;
-}
-
-/* Eslogan en gris oscuro */
-.texto-eslogan-oscuro {
-    color: #495057 !important;
-    font-size: 1.2rem;
-}
-
-/* ESTILOS DE LA BARRA DE NAVEGACIÓN UNIFICADA */
+/* Marca y eslogan en la esquina superior derecha */
 .marca-superior-derecha {
     line-height: 1.1;
     white-space: nowrap;
@@ -80,15 +40,143 @@ body {
     letter-spacing: 0.5px;
 }
 
-.nav-link {
-    white-space: nowrap;
+/* Zona principal del registro */
+.zona-principal-registro {
+    background-color: #f6f1df;
 }
 
-/* FOOTER CON TEXTOS PEQUEÑOS Y FINOS */
+/* Bloque izquierdo: mismo "LA OFICINA BAR" grande que el login */
+.bloque-marca-registro {
+    line-height: 0.95;
+}
+
+.columna-la-oficina {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    color: #111111;
+}
+
+.palabra-la {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 0.92;
+}
+
+.palabra-oficina {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.palabra-bar-gigante {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 8.6rem;
+    font-weight: 900;
+    line-height: 0.82;
+    color: #111111;
+    letter-spacing: -3px;
+}
+
+/* Eslogan en negrita */
+.subtitulo-eslogan-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 1.15rem;
+    font-weight: 900;
+    color: #212529;
+}
+
+/* Divisor vertical central */
+.divisor-vertical-registro {
+    width: 4px;
+    height: 100%;
+    min-height: 520px;
+    background-color: #d4a373;
+    border-radius: 2px;
+}
+
+/* Tarjeta del formulario de registro */
+.caja-formulario-registro {
+    max-width: 560px;
+    background-color: #eceef0;
+    border: 2.5px solid #5c636a;
+    border-radius: 12px;
+    padding: 1.5rem 1.75rem;
+    box-shadow: none;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.titulo-form-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 1.85rem;
+    color: #1f2328;
+}
+
+.subtitulo-form-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 0.8rem;
+    color: #4b525a;
+}
+
+.etiqueta-campo-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 0.92rem;
+    color: #1f2328;
+    margin-bottom: 0.3rem;
+}
+
+.campo-input-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 0.86rem;
+    width: 100% !important;
+    background-color: #cfd3d7 !important;
+    color: #1f2328 !important;
+    border: 2.5px solid #343a40 !important;
+    border-radius: 6px !important;
+    padding: 0.45rem 0.68rem;
+    box-shadow: none !important;
+}
+
+.campo-input-registro:focus {
+    background-color: #d7dbdf !important;
+    border-color: #111111 !important;
+    box-shadow: none !important;
+}
+
+.enlace-auxiliar-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 0.82rem;
+    color: #0d6efd;
+    text-decoration: underline;
+}
+
+.texto-login-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 0.82rem;
+    color: #1f2328;
+}
+
+.btn-registrarse-registro {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 0.92rem;
+    background-color: #212529;
+    color: #ffffff;
+    border: 1px solid #212529;
+    border-radius: 6px;
+    padding: 0.5rem 1.45rem;
+    box-shadow: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-registrarse-registro:hover {
+    background-color: #343a40;
+}
+
+/* Footer estándar */
 .footer-conocenos {
     background-color: #212529 !important;
     color: #f8f9fa !important;
     border-top: 3px solid #d4a373;
+    z-index: 1045;
 }
 
 .footer-conocenos h3 {
@@ -105,3 +193,19 @@ body {
     line-height: 1.3;
 }
 
+/* Ajuste responsivo */
+@media (max-width: 991.98px) {
+    .palabra-la,
+    .palabra-oficina {
+        font-size: 2.5rem;
+    }
+
+    .palabra-bar-gigante {
+        font-size: 5.4rem;
+    }
+
+    .caja-formulario-registro {
+        max-width: 100%;
+        padding: 1.35rem 1.25rem;
+    }
+}
