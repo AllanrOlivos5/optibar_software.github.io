@@ -8,7 +8,7 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del panel administrador -->
-    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=1">
+    <link rel="stylesheet" href="estilos_css/estilo_admin.css?v=2">
 </head>
 <body class="cuerpo-admin d-flex flex-column min-vh-100">
 
@@ -16,7 +16,7 @@
     <header class="barra-superior-admin bg-dark text-white px-3 py-2 d-flex align-items-center justify-content-between">
         <div class="d-flex align-items-center gap-3">
             <button type="button" id="btnToggleSidebar" class="btn-menu-movil d-lg-none" aria-label="Abrir menú">
-                ☰
+                Menu
             </button>
             <a href="inicio_admin.html" class="marca-barra-admin text-white text-decoration-none">
                 OPTIBAR <span class="submarca-barra">· LA OFICINA BAR</span>
@@ -25,14 +25,14 @@
 
         <div class="d-flex align-items-center gap-2">
             <span class="insignia-rol-admin">Administrador</span>
-            <a href="login_usuarios.html" class="btn-salir-admin text-decoration-none" title="Cerrar sesión">Salir ↪</a>
+            <a href="login_usuarios.html" class="btn-salir-admin text-decoration-none" title="Cerrar sesión">Salir</a>
         </div>
     </header>
 
     <!-- CONTENEDOR PRINCIPAL: MENÚ LATERAL + ÁREA DE TRABAJO -->
     <div class="contenedor-panel-admin d-flex flex-grow-1">
 
-        <!-- MENÚ LATERAL DESPLEGABLE -->
+        <!-- MENÚ LATERAL DESPLEGABLE (SOLO TEXTO) -->
         <aside id="sidebarAdmin" class="sidebar-admin">
             <div class="sidebar-encabezado">
                 <span class="titulo-sidebar-superior">PANEL ADMINISTRATIVO</span>
@@ -41,7 +41,7 @@
             <!-- INICIO (ACTIVO) -->
             <div class="px-2 pt-2 pb-1">
                 <button type="button" class="item-inicio-activo w-100 d-flex align-items-center justify-content-between" data-seccion="inicio">
-                    <span>▦ Inicio</span>
+                    <span>Inicio</span>
                     <span class="etiqueta-activo">Activo</span>
                 </button>
             </div>
@@ -52,7 +52,7 @@
             <!-- 1. Usuarios y roles -->
             <div class="grupo-desplegable">
                 <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuUsuarios" aria-expanded="false" aria-controls="menuUsuarios">
-                    <span>👥 Usuarios y roles</span>
+                    <span>Usuarios y roles</span>
                     <span class="flecha-desplegable">⌄</span>
                 </button>
                 <div class="collapse" id="menuUsuarios">
@@ -67,7 +67,7 @@
             <!-- 2. Empleados y conductores -->
             <div class="grupo-desplegable">
                 <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPersonal" aria-expanded="false" aria-controls="menuPersonal">
-                    <span>🪪 Empleados y conductores</span>
+                    <span>Empleados y conductores</span>
                     <span class="flecha-desplegable">⌄</span>
                 </button>
                 <div class="collapse" id="menuPersonal">
@@ -82,7 +82,7 @@
             <!-- 3. Menú e inventario -->
             <div class="grupo-desplegable">
                 <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuInventario" aria-expanded="false" aria-controls="menuInventario">
-                    <span>🍾 Menú e inventario</span>
+                    <span>Menú e inventario</span>
                     <span class="flecha-desplegable">⌄</span>
                 </button>
                 <div class="collapse" id="menuInventario">
@@ -97,7 +97,7 @@
             <!-- 4. Pedidos y mesas -->
             <div class="grupo-desplegable">
                 <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPedidosMesas" aria-expanded="false" aria-controls="menuPedidosMesas">
-                    <span>📋 Pedidos y mesas</span>
+                    <span>Pedidos y mesas</span>
                     <span class="flecha-desplegable">⌄</span>
                 </button>
                 <div class="collapse" id="menuPedidosMesas">
@@ -112,7 +112,7 @@
             <!-- 5. Promociones y eventos -->
             <div class="grupo-desplegable">
                 <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuPromociones" aria-expanded="false" aria-controls="menuPromociones">
-                    <span>🎉 Promociones y eventos</span>
+                    <span>Promociones y eventos</span>
                     <span class="flecha-desplegable">⌄</span>
                 </button>
                 <div class="collapse" id="menuPromociones">
@@ -129,7 +129,7 @@
             <!-- 6. Reportes y métricas -->
             <div class="grupo-desplegable">
                 <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuReportes" aria-expanded="false" aria-controls="menuReportes">
-                    <span>📊 Reportes y métricas</span>
+                    <span>Reportes y métricas</span>
                     <span class="flecha-desplegable">⌄</span>
                 </button>
                 <div class="collapse" id="menuReportes">
@@ -143,7 +143,7 @@
             <!-- 7. Seguridad y autoridad -->
             <div class="grupo-desplegable pb-3">
                 <button type="button" class="btn-grupo-sidebar" data-bs-toggle="collapse" data-bs-target="#menuSeguridad" aria-expanded="false" aria-controls="menuSeguridad">
-                    <span>🛡️ Seguridad y autoridad</span>
+                    <span>Seguridad y autoridad</span>
                     <span class="flecha-desplegable">⌄</span>
                 </button>
                 <div class="collapse" id="menuSeguridad">
@@ -158,6 +158,18 @@
         <!-- ÁREA DE TRABAJO PRINCIPAL (DASHBOARD) -->
         <main class="area-trabajo-admin flex-grow-1 p-3 p-md-4">
 
+            <!-- TÍTULO SÚPER GRANDE ARRIBA DE "LA OFICINA BAR" -->
+            <div class="banner-marca-superior-admin mb-4 pb-3">
+                <div class="bloque-marca-admin d-inline-flex align-items-center gap-4">
+                    <div class="columna-la-oficina-admin text-start">
+                        <div class="palabra-la-admin">LA</div>
+                        <div class="palabra-oficina-admin">OFICINA</div>
+                    </div>
+                    <div class="palabra-bar-gigante-admin">BAR</div>
+                </div>
+                <p class="eslogan-marca-admin mt-2 mb-0">Administra • Optimiza • Destaca</p>
+            </div>
+
             <!-- ENCABEZADO DEL DASHBOARD -->
             <div class="encabezado-dashboard mb-4">
                 <h1 class="titulo-dashboard mb-1">Panel de administración</h1>
@@ -166,14 +178,13 @@
                 </p>
             </div>
 
-            <!-- A. INDICADORES GENERALES (4 TARJETAS SUPERIORES) -->
+            <!-- A. INDICADORES GENERALES (4 TARJETAS SUPERIORES, SIN ÍCONOS) -->
             <section class="mb-4" aria-label="Indicadores generales">
                 <div class="row g-3">
                     <div class="col-12 col-sm-6 col-xl-3">
                         <div class="tarjeta-indicador">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="mb-2">
                                 <span class="etiqueta-indicador">Pedidos de hoy</span>
-                                <span class="icono-indicador">🛍️</span>
                             </div>
                             <div class="valor-indicador">28</div>
                             <div class="detalle-indicador">Pedidos realizados durante el día</div>
@@ -182,9 +193,8 @@
 
                     <div class="col-12 col-sm-6 col-xl-3">
                         <div class="tarjeta-indicador">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="mb-2">
                                 <span class="etiqueta-indicador">Personal registrado</span>
-                                <span class="icono-indicador">👥</span>
                             </div>
                             <div class="valor-indicador">12</div>
                             <div class="detalle-indicador">Empleados y conductores activos</div>
@@ -193,9 +203,8 @@
 
                     <div class="col-12 col-sm-6 col-xl-3">
                         <div class="tarjeta-indicador">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="mb-2">
                                 <span class="etiqueta-indicador">Mesas ocupadas</span>
-                                <span class="icono-indicador">🪑</span>
                             </div>
                             <div class="valor-indicador">8 / 15</div>
                             <div class="detalle-indicador">8 ocupadas · 7 disponibles</div>
@@ -204,9 +213,8 @@
 
                     <div class="col-12 col-sm-6 col-xl-3">
                         <div class="tarjeta-indicador tarjeta-alerta-baja">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="mb-2">
                                 <span class="etiqueta-indicador">Existencias bajas</span>
-                                <span class="icono-indicador">⚠️</span>
                             </div>
                             <div class="valor-indicador">5</div>
                             <div class="detalle-indicador">Productos próximos a agotarse</div>
@@ -304,17 +312,17 @@
 
                         <div class="lista-alertas d-flex flex-column gap-3">
                             <div class="alerta-item alerta-critica">
-                                <div class="alerta-titulo">⚠️ Producto agotado: Cerveza Artesanal Rubia</div>
+                                <div class="alerta-titulo">Producto agotado: Cerveza Artesanal Rubia</div>
                                 <p class="alerta-texto mb-0">Stock en 0 unidades. Reponer inventario antes del turno nocturno.</p>
                             </div>
 
                             <div class="alerta-item alerta-advertencia">
-                                <div class="alerta-titulo">📉 Próximos a agotarse (4 productos)</div>
+                                <div class="alerta-titulo">Próximos a agotarse (4 productos)</div>
                                 <p class="alerta-texto mb-0">Aguardiente, Whisky Estándar, Hielo en bolsa y Limones por debajo del mínimo.</p>
                             </div>
 
                             <div class="alerta-item alerta-reserva">
-                                <div class="alerta-titulo">📅 3 reservas pendientes por confirmar</div>
+                                <div class="alerta-titulo">3 reservas pendientes por confirmar</div>
                                 <p class="alerta-texto mb-0">Solicitudes de mesa para hoy entre las 19:00 y las 21:30.</p>
                             </div>
                         </div>

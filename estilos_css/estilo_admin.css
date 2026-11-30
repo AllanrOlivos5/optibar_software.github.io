@@ -51,7 +51,7 @@ body.cuerpo-admin {
     border: 1.5px solid #d4a373;
     border-radius: 6px;
     padding: 0.2rem 0.55rem;
-    font-size: 1rem;
+    font-size: 0.75rem;
 }
 
 /* Menú lateral desplegable */
@@ -124,7 +124,7 @@ body.cuerpo-admin {
 .lista-subopciones {
     list-style: none;
     margin: 0.15rem 0 0.4rem;
-    padding: 0 0.6rem 0 1.85rem;
+    padding: 0 0.6rem 0 1.4rem;
 }
 
 .subopcion-link {
@@ -144,6 +144,45 @@ body.cuerpo-admin {
 /* Área de trabajo principal */
 .area-trabajo-admin {
     background-color: #f6f1df;
+}
+
+/* Título súper grande LA OFICINA BAR arriba */
+.banner-marca-superior-admin {
+    border-bottom: 3px solid #d4a373;
+}
+
+.bloque-marca-admin {
+    line-height: 0.95;
+}
+
+.columna-la-oficina-admin {
+    color: #111111;
+}
+
+.palabra-la-admin {
+    font-size: 3.4rem;
+    font-weight: 900;
+    line-height: 0.92;
+}
+
+.palabra-oficina-admin {
+    font-size: 3.4rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.palabra-bar-gigante-admin {
+    font-size: 7.4rem;
+    font-weight: 900;
+    line-height: 0.82;
+    color: #111111;
+    letter-spacing: -3px;
+}
+
+.eslogan-marca-admin {
+    font-size: 1rem;
+    font-weight: 900;
+    color: #212529;
 }
 
 .titulo-dashboard {
@@ -170,12 +209,8 @@ body.cuerpo-admin {
 }
 
 .etiqueta-indicador {
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     color: #343a40;
-}
-
-.icono-indicador {
-    font-size: 1.1rem;
 }
 
 .valor-indicador {
@@ -336,5 +371,14 @@ body.cuerpo-admin {
 
     .sidebar-admin.abierto {
         left: 0;
+    }
+
+    .palabra-la-admin,
+    .palabra-oficina-admin {
+        font-size: 2.3rem;
+    }
+
+    .palabra-bar-gigante-admin {
+        font-size: 5rem;
     }
 }
