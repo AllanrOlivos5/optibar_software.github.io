@@ -8,7 +8,7 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del login -->
-    <link rel="stylesheet" href="estilos_css/estilo_login.css?v=4">
+    <link rel="stylesheet" href="estilos_css/estilo_login.css?v=5">
 </head>
 <body class="fondo-crema-login d-flex flex-column min-vh-100">
 
@@ -61,14 +61,14 @@
                     <div class="divisor-vertical-login"></div>
                 </div>
 
-                <!-- COLUMNA DERECHA: FORMULARIO ESTILO SEGUNDA CAPTURA + ROLES SIMULADOS -->
+                <!-- COLUMNA DERECHA: FORMULARIO IGUAL AL DE REGISTRO CON OPCIONES DEL LOGIN -->
                 <div class="col-12 col-lg-5">
                     <div class="caja-formulario-login">
                         <h2 class="titulo-form-login mb-1">Iniciar Sesión</h2>
-                        <p class="subtitulo-form-login mb-3">Ingresa tus datos para acceder al sistema</p>
+                        <p class="subtitulo-form-login mb-4">Ingresa tus datos para acceder a OptiBar</p>
 
                         <form id="formLoginSimulado" action="#" method="post">
-                            <div class="mb-2">
+                            <div class="mb-3">
                                 <label for="rolUsuario" class="form-label etiqueta-campo-login">Rol de acceso:</label>
                                 <select id="rolUsuario" name="rolUsuario" class="form-select campo-input-login">
                                     <option value="administrador">Administrador</option>
@@ -78,7 +78,7 @@
                                 </select>
                             </div>
 
-                            <div class="mb-2">
+                            <div class="mb-3">
                                 <label for="tipoDocumento" class="form-label etiqueta-campo-login">Tipo de Documento:</label>
                                 <select id="tipoDocumento" name="tipoDocumento" class="form-select campo-input-login">
                                     <option value="CC" selected>Cédula de Ciudadanía</option>
@@ -88,8 +88,8 @@
                                 </select>
                             </div>
 
-                            <div class="mb-2">
-                                <label for="numeroDocumento" class="form-label etiqueta-campo-login">Número de documento:</label>
+                            <div class="mb-3">
+                                <label for="numeroDocumento" class="form-label etiqueta-campo-login">Número de Documento:</label>
                                 <input type="text" id="numeroDocumento" name="numeroDocumento" class="form-control campo-input-login" required>
                             </div>
 
@@ -98,11 +98,11 @@
                                 <input type="password" id="password" name="password" class="form-control campo-input-login" required>
                             </div>
 
-                            <div class="mb-1">
+                            <div class="mb-2">
                                 <a href="recuperacion_password.html" class="enlace-auxiliar-login">Olvidé mi contraseña</a>
                             </div>
 
-                            <div class="mb-3">
+                            <div class="mb-4">
                                 <p class="texto-registro-login m-0">
                                     ¿No tienes cuenta? <a href="registro_usuarios.html" class="enlace-auxiliar-login">Regístrate aquí</a>
                                 </p>

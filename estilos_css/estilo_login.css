@@ -87,76 +87,76 @@ body.fondo-crema-login {
 /* Divisor vertical en escritorio */
 .divisor-vertical-login {
     width: 1.5px;
-    min-height: 390px;
+    min-height: 430px;
     background-color: #c8beaa;
 }
 
-/* Tarjeta del formulario con estilo de la segunda captura */
+/* Tarjeta igualada al estilo del formulario de registro */
 .caja-formulario-login {
-    background-color: #eceeef;
-    border: 1px solid #cfd4da;
-    border-radius: 8px;
-    padding: 1.5rem 1.65rem;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    background-color: #eceef0;
+    border: 1px solid #d4d7dc;
+    border-radius: 12px;
+    padding: 2rem 2.2rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
     font-family: 'Arial Black', Gadget, sans-serif;
 }
 
 .titulo-form-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 1.45rem;
+    font-size: 1.7rem;
     color: #1f2328;
 }
 
 .subtitulo-form-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 0.72rem;
-    color: #495057;
+    font-size: 0.8rem;
+    color: #4b525a;
 }
 
 .etiqueta-campo-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: #1f2328;
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.4rem;
 }
 
 .campo-input-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 0.8rem;
-    background-color: #dfe3e7 !important;
+    font-size: 0.84rem;
+    background-color: #cfd3d7 !important;
     color: #1f2328 !important;
-    border: 1px solid #b8bec5 !important;
-    border-radius: 5px !important;
-    padding: 0.45rem 0.65rem;
+    border: 1.5px solid #9aa0a6 !important;
+    border-radius: 6px !important;
+    padding: 0.55rem 0.75rem;
 }
 
 .campo-input-login:focus {
-    background-color: #e7eaed !important;
+    background-color: #d7dbdf !important;
     border-color: #212529 !important;
     box-shadow: none !important;
 }
 
 .enlace-auxiliar-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 0.72rem;
+    font-size: 0.78rem;
     color: #0d6efd;
     text-decoration: underline;
 }
 
 .texto-registro-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 0.72rem;
+    font-size: 0.78rem;
     color: #1f2328;
 }
 
 .btn-ingresar-login {
     font-family: 'Arial Black', Gadget, sans-serif;
-    font-size: 0.82rem;
+    font-size: 0.9rem;
     background-color: #212529;
     color: #ffffff;
     border: 1px solid #212529;
-    border-radius: 5px;
-    padding: 0.42rem 1.25rem;
+    border-radius: 6px;
+    padding: 0.52rem 1.5rem;
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
@@ -196,5 +196,9 @@ body.fondo-crema-login {
 
     .palabra-bar-gigante {
         font-size: 5rem;
+    }
+
+    .caja-formulario-login {
+        padding: 1.5rem 1.35rem;
     }
 }
