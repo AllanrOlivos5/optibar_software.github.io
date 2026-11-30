@@ -8,7 +8,7 @@
     <!-- Bootstrap 5 local -->
     <link rel="stylesheet" href="estilos_css/bootstrap.css">
     <!-- Hoja de estilos exclusiva del login -->
-    <link rel="stylesheet" href="estilos_css/estilo_login.css?v=3">
+    <link rel="stylesheet" href="estilos_css/estilo_login.css?v=4">
 </head>
 <body class="fondo-crema-login d-flex flex-column min-vh-100">
 
@@ -99,12 +99,12 @@
                             </div>
 
                             <div class="mb-1">
-                                <a href="#recuperar" class="enlace-auxiliar-login">Olvidé mi contraseña</a>
+                                <a href="recuperacion_password.html" class="enlace-auxiliar-login">Olvidé mi contraseña</a>
                             </div>
 
                             <div class="mb-3">
                                 <p class="texto-registro-login m-0">
-                                    ¿No tienes cuenta? <a href="#registro" class="enlace-auxiliar-login">Regístrate aquí</a>
+                                    ¿No tienes cuenta? <a href="registro_usuarios.html" class="enlace-auxiliar-login">Regístrate aquí</a>
                                 </p>
                             </div>
 
@@ -147,13 +147,13 @@
             const rol = document.getElementById('rolUsuario').value;
 
             if (rol === 'administrador') {
-                window.location.href = 'panel_administrador.html';
+                window.location.href = 'inicio_admin.html';
             } else if (rol === 'empleado') {
-                window.location.href = 'panel_empleado.html';
+                window.location.href = 'inicio_empleado.html';
             } else if (rol === 'conductor') {
-                window.location.href = 'panel_conductor.html';
+                window.location.href = 'inicio_conductor.html';
             } else {
-                window.location.href = 'index.html';
+                window.location.href = 'inicio_cliente.html';
             }
         });
     </script>
