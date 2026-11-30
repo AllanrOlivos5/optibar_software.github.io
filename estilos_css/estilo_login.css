@@ -123,20 +123,21 @@ body.fondo-crema-login {
     margin-bottom: 0.35rem;
 }
 
+/* Recuadros de información con borde un poco más grueso y oscuro */
 .campo-input-login {
     font-family: 'Arial Black', Gadget, sans-serif;
     font-size: 0.9rem;
     width: 100% !important;
     background-color: #cfd3d7 !important;
     color: #1f2328 !important;
-    border: 1.5px solid #5c636a !important;
+    border: 2.5px solid #343a40 !important;
     border-radius: 6px !important;
     padding: 0.52rem 0.72rem;
 }
 
 .campo-input-login:focus {
     background-color: #d7dbdf !important;
-    border-color: #212529 !important;
+    border-color: #111111 !important;
     box-shadow: none !important;
 }
 
